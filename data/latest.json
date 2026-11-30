@@ -1,15 +1,65 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "source": "kworb.net global_daily + spotify-web-api",
   "track_count": 50,
   "tracks": [
     {
       "rank": 1,
+      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "daily_streams": 5757453,
+      "total_streams": 27703270,
+      "spotify": {
+        "id": "0bYg9bo50gSsH3LtXe2SQn",
+        "name": "All I Want for Christmas Is You",
+        "artists": [
+          "Mariah Carey"
+        ],
+        "album": "Merry Christmas",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+        "popularity": 0,
+        "duration_ms": 241562,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+        "explicit": false,
+        "release_date": "1994-10-28"
+      },
+      "display_title": "All I Want for Christmas Is You",
+      "display_artist": "Mariah Carey"
+    },
+    {
+      "rank": 2,
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "daily_streams": 5592456,
+      "total_streams": 27794854,
+      "spotify": {
+        "id": "2FRnf9qhLbvw8fu4IBXx78",
+        "name": "Last Christmas",
+        "artists": [
+          "Wham!"
+        ],
+        "album": "LAST CHRISTMAS",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+        "popularity": 0,
+        "duration_ms": 262960,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+        "explicit": false,
+        "release_date": "1984-11-29"
+      },
+      "display_title": "Last Christmas",
+      "display_artist": "Wham!"
+    },
+    {
+      "rank": 3,
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "title": "Flower In A Hurricane",
       "artist": "Justice",
-      "daily_streams": 4947893,
-      "total_streams": 33951380,
+      "daily_streams": 4566975,
+      "total_streams": 33941963,
       "spotify": {
         "id": "4HCOHRCSQelz2GPX8iTamO",
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
@@ -33,62 +83,12 @@
       "display_artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard"
     },
     {
-      "rank": 2,
-      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "daily_streams": 4642057,
-      "total_streams": 25491110,
-      "spotify": {
-        "id": "0bYg9bo50gSsH3LtXe2SQn",
-        "name": "All I Want for Christmas Is You",
-        "artists": [
-          "Mariah Carey"
-        ],
-        "album": "Merry Christmas",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
-        "popularity": 0,
-        "duration_ms": 241562,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-        "explicit": false,
-        "release_date": "1994-10-28"
-      },
-      "display_title": "All I Want for Christmas Is You",
-      "display_artist": "Mariah Carey"
-    },
-    {
-      "rank": 3,
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "daily_streams": 4559881,
-      "total_streams": 25794330,
-      "spotify": {
-        "id": "2FRnf9qhLbvw8fu4IBXx78",
-        "name": "Last Christmas",
-        "artists": [
-          "Wham!"
-        ],
-        "album": "LAST CHRISTMAS",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
-        "popularity": 0,
-        "duration_ms": 262960,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-        "explicit": false,
-        "release_date": "1984-11-29"
-      },
-      "display_title": "Last Christmas",
-      "display_artist": "Wham!"
-    },
-    {
       "rank": 4,
       "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
       "title": "Stop The Wedding!",
       "artist": "Ashe",
-      "daily_streams": 4150868,
-      "total_streams": 30683874,
+      "daily_streams": 4151269,
+      "total_streams": 30321800,
       "spotify": {
         "id": "7MOO89Qv9AV7VZkt5mcqA8",
         "name": "Stop The Wedding!",
@@ -109,11 +109,61 @@
     },
     {
       "rank": 5,
+      "track_id": "2EjXfH91m7f8HiJN1yQg97",
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "daily_streams": 4147511,
+      "total_streams": 19087947,
+      "spotify": {
+        "id": "2EjXfH91m7f8HiJN1yQg97",
+        "name": "Rockin' Around The Christmas Tree",
+        "artists": [
+          "Brenda Lee"
+        ],
+        "album": "Merry Christmas From Brenda Lee",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+        "popularity": 0,
+        "duration_ms": 126266,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+        "explicit": false,
+        "release_date": "1964-10-19"
+      },
+      "display_title": "Rockin' Around The Christmas Tree",
+      "display_artist": "Brenda Lee"
+    },
+    {
+      "rank": 6,
+      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "daily_streams": 4091434,
+      "total_streams": 19071339,
+      "spotify": {
+        "id": "7vQbuQcyTflfCIOu3Uzzya",
+        "name": "Jingle Bell Rock",
+        "artists": [
+          "Bobby Helms"
+        ],
+        "album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+        "popularity": 0,
+        "duration_ms": 130973,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+        "explicit": false,
+        "release_date": "1957-12-02"
+      },
+      "display_title": "Jingle Bell Rock",
+      "display_artist": "Bobby Helms"
+    },
+    {
+      "rank": 7,
       "track_id": "3h5T5JypYU7huFiVYhv1dr",
       "title": "BbY WOW",
       "artist": "KAROL G",
-      "daily_streams": 4144946,
-      "total_streams": 29310386,
+      "daily_streams": 4078145,
+      "total_streams": 28698673,
       "spotify": {
         "id": "3h5T5JypYU7huFiVYhv1dr",
         "name": "BbY WOW",
@@ -135,87 +185,87 @@
       "display_artist": "KAROL G, Judeline, rusowsky"
     },
     {
-      "rank": 6,
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "daily_streams": 3302677,
-      "total_streams": 23690476,
-      "spotify": {
-        "id": "2sFepQNyl1WjpROruP8bJ0",
-        "name": "Housewife",
-        "artists": [
-          "Tate McRae"
-        ],
-        "album": "Housewife",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
-        "popularity": 0,
-        "duration_ms": 208810,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-        "explicit": false,
-        "release_date": "2026-10-15"
-      },
-      "display_title": "Housewife",
-      "display_artist": "Tate McRae"
-    },
-    {
-      "rank": 7,
-      "track_id": "2EjXfH91m7f8HiJN1yQg97",
-      "title": "Rockin' Around The Christmas Tree",
-      "artist": "Brenda Lee",
-      "daily_streams": 3297003,
-      "total_streams": 17255555,
-      "spotify": {
-        "id": "2EjXfH91m7f8HiJN1yQg97",
-        "name": "Rockin' Around The Christmas Tree",
-        "artists": [
-          "Brenda Lee"
-        ],
-        "album": "Merry Christmas From Brenda Lee",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
-        "popularity": 0,
-        "duration_ms": 126266,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-        "explicit": false,
-        "release_date": "1964-10-19"
-      },
-      "display_title": "Rockin' Around The Christmas Tree",
-      "display_artist": "Brenda Lee"
-    },
-    {
       "rank": 8,
-      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "daily_streams": 3242502,
-      "total_streams": 17363582,
+      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
+      "title": "Snowman",
+      "artist": "Sia",
+      "daily_streams": 3719631,
+      "total_streams": 18480523,
       "spotify": {
-        "id": "7vQbuQcyTflfCIOu3Uzzya",
-        "name": "Jingle Bell Rock",
+        "id": "7uoFMmxln0GPXQ0AcCBXRq",
+        "name": "Snowman",
         "artists": [
-          "Bobby Helms"
+          "Sia"
         ],
-        "album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+        "album": "Everyday Is Christmas (Deluxe Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
         "popularity": 0,
-        "duration_ms": 130973,
+        "duration_ms": 165900,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+        "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
         "explicit": false,
-        "release_date": "1957-12-02"
+        "release_date": "2018-11-01"
       },
-      "display_title": "Jingle Bell Rock",
-      "display_artist": "Bobby Helms"
+      "display_title": "Snowman",
+      "display_artist": "Sia"
     },
     {
       "rank": 9,
+      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "daily_streams": 3675604,
+      "total_streams": 17849600,
+      "spotify": {
+        "id": "0lizgQ7Qw35od7CYaoMBZb",
+        "name": "Santa Tell Me",
+        "artists": [
+          "Ariana Grande"
+        ],
+        "album": "Santa Tell Me",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+        "popularity": 0,
+        "duration_ms": 204093,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+        "explicit": false,
+        "release_date": "2014-11-24"
+      },
+      "display_title": "Santa Tell Me",
+      "display_artist": "Ariana Grande"
+    },
+    {
+      "rank": 10,
+      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "daily_streams": 3613728,
+      "total_streams": 16886142,
+      "spotify": {
+        "id": "3nAp4IvdMPPWEH9uuXFFV5",
+        "name": "Underneath the Tree",
+        "artists": [
+          "Kelly Clarkson"
+        ],
+        "album": "Wrapped In Red",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c87992b7588879f66d192905",
+        "popularity": 0,
+        "duration_ms": 229638,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+        "explicit": false,
+        "release_date": "2013-10-25"
+      },
+      "display_title": "Underneath the Tree",
+      "display_artist": "Kelly Clarkson"
+    },
+    {
+      "rank": 11,
       "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
       "title": "Babydoll",
       "artist": "Jamie Miller",
-      "daily_streams": 3237040,
-      "total_streams": 20759843,
+      "daily_streams": 3210221,
+      "total_streams": 21017998,
       "spotify": {
         "id": "1o9mAOmNm3wT2NdyGV1Ard",
         "name": "Babydoll",
@@ -235,12 +285,112 @@
       "display_artist": "Jamie Miller"
     },
     {
-      "rank": 10,
+      "rank": 12,
+      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "daily_streams": 3160837,
+      "total_streams": 14178542,
+      "spotify": {
+        "id": "1IcR6RlgvDczfvoWJSSY2A",
+        "name": "It's the Most Wonderful Time of the Year",
+        "artists": [
+          "Andy Williams"
+        ],
+        "album": "The Andy Williams Christmas Album",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273585897779cf3591ba0f07650",
+        "popularity": 0,
+        "duration_ms": 151000,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+        "explicit": false,
+        "release_date": "1963"
+      },
+      "display_title": "It's the Most Wonderful Time of the Year",
+      "display_artist": "Andy Williams"
+    },
+    {
+      "rank": 13,
+      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "daily_streams": 3156795,
+      "total_streams": 13919062,
+      "spotify": {
+        "id": "2uFaJJtFpPDc5Pa95XzTvg",
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "artists": [
+          "Dean Martin"
+        ],
+        "album": "A Winter Romance",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+        "popularity": 0,
+        "duration_ms": 117146,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+        "explicit": false,
+        "release_date": "1959-01-01"
+      },
+      "display_title": "Let It Snow! Let It Snow! Let It Snow!",
+      "display_artist": "Dean Martin"
+    },
+    {
+      "rank": 14,
+      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artist": "Michael Bubl\u00c3\u00a9",
+      "daily_streams": 3138061,
+      "total_streams": 14416336,
+      "spotify": {
+        "id": "1rv46mRwDqMEhOBZ7vODg3",
+        "name": "It's Beginning to Look a Lot like Christmas",
+        "artists": [
+          "Michael Bubl\u00e9"
+        ],
+        "album": "Christmas (Deluxe Special Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b601df2f604eabf6f1302337",
+        "popularity": 0,
+        "duration_ms": 207199,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+        "explicit": false,
+        "release_date": "2011-10-24"
+      },
+      "display_title": "It's Beginning to Look a Lot like Christmas",
+      "display_artist": "Michael Bubl\u00e9"
+    },
+    {
+      "rank": 15,
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "daily_streams": 3125828,
+      "total_streams": 23284608,
+      "spotify": {
+        "id": "2sFepQNyl1WjpROruP8bJ0",
+        "name": "Housewife",
+        "artists": [
+          "Tate McRae"
+        ],
+        "album": "Housewife",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+        "popularity": 0,
+        "duration_ms": 208810,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+        "explicit": false,
+        "release_date": "2026-10-15"
+      },
+      "display_title": "Housewife",
+      "display_artist": "Tate McRae"
+    },
+    {
+      "rank": 16,
       "track_id": "6VDw2mGBIa4csypjOhS6JT",
       "title": "Suzuki (from GTAVI: The Album)",
       "artist": "Fuerza Regida",
-      "daily_streams": 3196363,
-      "total_streams": 22309758,
+      "daily_streams": 3102086,
+      "total_streams": 22055018,
       "spotify": {
         "id": "6VDw2mGBIa4csypjOhS6JT",
         "name": "Suzuki (from GTAVI: The Album)",
@@ -261,12 +411,12 @@
       "display_artist": "Fuerza Regida, Grand Theft Auto VI"
     },
     {
-      "rank": 11,
+      "rank": 17,
       "track_id": "55pBIZO1cqoldeqpp5WR7H",
       "title": "the cure",
       "artist": "Olivia Rodrigo",
-      "daily_streams": 3105442,
-      "total_streams": 22999181,
+      "daily_streams": 3082877,
+      "total_streams": 22762895,
       "spotify": {
         "id": "55pBIZO1cqoldeqpp5WR7H",
         "name": "the cure",
@@ -286,468 +436,12 @@
       "display_artist": "Olivia Rodrigo"
     },
     {
-      "rank": 12,
-      "track_id": "0quNm8c3QIzX86qnIXp5in",
-      "title": "Sexo Nama",
-      "artist": "Anuel AA",
-      "daily_streams": 3069132,
-      "total_streams": 3069132,
-      "spotify": {
-        "id": "0quNm8c3QIzX86qnIXp5in",
-        "name": "Sexo Nama",
-        "artists": [
-          "Anuel AA",
-          "De La Rose"
-        ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-        "popularity": 0,
-        "duration_ms": 290285,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-        "explicit": true,
-        "release_date": "2026-11-26"
-      },
-      "display_title": "Sexo Nama",
-      "display_artist": "Anuel AA, De La Rose"
-    },
-    {
-      "rank": 13,
-      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
-      "title": "Snowman",
-      "artist": "Sia",
-      "daily_streams": 3021653,
-      "total_streams": 17105455,
-      "spotify": {
-        "id": "7uoFMmxln0GPXQ0AcCBXRq",
-        "name": "Snowman",
-        "artists": [
-          "Sia"
-        ],
-        "album": "Everyday Is Christmas (Deluxe Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
-        "popularity": 0,
-        "duration_ms": 165900,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-        "explicit": false,
-        "release_date": "2018-11-01"
-      },
-      "display_title": "Snowman",
-      "display_artist": "Sia"
-    },
-    {
-      "rank": 14,
-      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
-      "title": "Santa Tell Me",
-      "artist": "Ariana Grande",
-      "daily_streams": 2976362,
-      "total_streams": 16400139,
-      "spotify": {
-        "id": "0lizgQ7Qw35od7CYaoMBZb",
-        "name": "Santa Tell Me",
-        "artists": [
-          "Ariana Grande"
-        ],
-        "album": "Santa Tell Me",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
-        "popularity": 0,
-        "duration_ms": 204093,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-        "explicit": false,
-        "release_date": "2014-11-24"
-      },
-      "display_title": "Santa Tell Me",
-      "display_artist": "Ariana Grande"
-    },
-    {
-      "rank": 15,
-      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
-      "title": "Nicole Kidman",
-      "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2942039,
-      "total_streams": 21449209,
-      "spotify": {
-        "id": "70cHKK8bHAfJrOGVnfRG9J",
-        "name": "Nicole Kidman",
-        "artists": [
-          "AD\u00c9LA"
-        ],
-        "album": "PRIMA",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-        "popularity": 0,
-        "duration_ms": 181270,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-        "explicit": true,
-        "release_date": "2026-09-04"
-      },
-      "display_title": "Nicole Kidman",
-      "display_artist": "AD\u00c9LA"
-    },
-    {
-      "rank": 16,
-      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
-      "title": "Underneath the Tree",
-      "artist": "Kelly Clarkson",
-      "daily_streams": 2843098,
-      "total_streams": 15396630,
-      "spotify": {
-        "id": "3nAp4IvdMPPWEH9uuXFFV5",
-        "name": "Underneath the Tree",
-        "artists": [
-          "Kelly Clarkson"
-        ],
-        "album": "Wrapped In Red",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273c87992b7588879f66d192905",
-        "popularity": 0,
-        "duration_ms": 229638,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
-        "explicit": false,
-        "release_date": "2013-10-25"
-      },
-      "display_title": "Underneath the Tree",
-      "display_artist": "Kelly Clarkson"
-    },
-    {
-      "rank": 17,
-      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
-      "title": "Ain't In LA",
-      "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2796476,
-      "total_streams": 20297669,
-      "spotify": {
-        "id": "6U9VpmP3dEinuezxCJ2Zg9",
-        "name": "Ain't In LA",
-        "artists": [
-          "AD\u00c9LA"
-        ],
-        "album": "PRIMA",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-        "popularity": 0,
-        "duration_ms": 184927,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-        "explicit": true,
-        "release_date": "2026-09-04"
-      },
-      "display_title": "Ain't In LA",
-      "display_artist": "AD\u00c9LA"
-    },
-    {
       "rank": 18,
-      "track_id": "4rKEWNZrYYo66knSxFxE2J",
-      "title": "Vuelve",
-      "artist": "Anuel AA",
-      "daily_streams": 2702390,
-      "total_streams": 10505626,
-      "spotify": {
-        "id": "4rKEWNZrYYo66knSxFxE2J",
-        "name": "Vuelve",
-        "artists": [
-          "Anuel AA"
-        ],
-        "album": "Vuelve",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273a9bee9857e7d25a7fc6daff6",
-        "popularity": 0,
-        "duration_ms": 290372,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4rKEWNZrYYo66knSxFxE2J",
-        "explicit": true,
-        "release_date": "2026-10-09"
-      },
-      "display_title": "Vuelve",
-      "display_artist": "Anuel AA"
-    },
-    {
-      "rank": 19,
-      "track_id": "5uEAwz0xd8qsvVmWs5O5nQ",
-      "title": "Los Diablos",
-      "artist": "Anuel AA",
-      "daily_streams": 2677901,
-      "total_streams": 2677901,
-      "spotify": {
-        "id": "5uEAwz0xd8qsvVmWs5O5nQ",
-        "name": "Los Diablos",
-        "artists": [
-          "Anuel AA",
-          "Cosculluela",
-          "Chris Jedi"
-        ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-        "popularity": 0,
-        "duration_ms": 280000,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
-        "explicit": true,
-        "release_date": "2026-11-26"
-      },
-      "display_title": "Los Diablos",
-      "display_artist": "Anuel AA, Cosculluela, Chris Jedi"
-    },
-    {
-      "rank": 20,
-      "track_id": "30YpKShBDGUAGfUx2BfVIb",
-      "title": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "daily_streams": 2632657,
-      "total_streams": 9128194,
-      "spotify": {
-        "id": "30YpKShBDGUAGfUx2BfVIb",
-        "name": "Burn This Shit Down (from GTAVI: The Album)",
-        "artists": [
-          "Travis Scott",
-          "Grand Theft Auto VI"
-        ],
-        "album": "Burn This Shit Down (from GTAVI: The Album)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-        "popularity": 0,
-        "duration_ms": 260000,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
-        "explicit": true,
-        "release_date": "2026-11-19"
-      },
-      "display_title": "Burn This Shit Down (from GTAVI: The Album)",
-      "display_artist": "Travis Scott, Grand Theft Auto VI"
-    },
-    {
-      "rank": 21,
-      "track_id": "7qjZnBKE73H4Oxkopwulqe",
-      "title": "back to friends",
-      "artist": "sombr",
-      "daily_streams": 2605492,
-      "total_streams": 18011337,
-      "spotify": {
-        "id": "7qjZnBKE73H4Oxkopwulqe",
-        "name": "back to friends",
-        "artists": [
-          "sombr"
-        ],
-        "album": "I Barely Know Her",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
-        "popularity": 0,
-        "duration_ms": 199032,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
-        "explicit": false,
-        "release_date": "2025-08-22"
-      },
-      "display_title": "back to friends",
-      "display_artist": "sombr"
-    },
-    {
-      "rank": 22,
-      "track_id": "3DaqQ9fD4CAWrGCN3pWiso",
-      "title": "Neblina",
-      "artist": "Anuel AA",
-      "daily_streams": 2511999,
-      "total_streams": 2511999,
-      "spotify": {
-        "id": "3DaqQ9fD4CAWrGCN3pWiso",
-        "name": "Neblina",
-        "artists": [
-          "Anuel AA",
-          "Ovy On The Drums"
-        ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-        "popularity": 0,
-        "duration_ms": 217731,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-        "explicit": true,
-        "release_date": "2026-11-26"
-      },
-      "display_title": "Neblina",
-      "display_artist": "Anuel AA, Ovy On The Drums"
-    },
-    {
-      "rank": 23,
-      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
-      "title": "It's the Most Wonderful Time of the Year",
-      "artist": "Andy Williams",
-      "daily_streams": 2457913,
-      "total_streams": 12729571,
-      "spotify": {
-        "id": "1IcR6RlgvDczfvoWJSSY2A",
-        "name": "It's the Most Wonderful Time of the Year",
-        "artists": [
-          "Andy Williams"
-        ],
-        "album": "The Andy Williams Christmas Album",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273585897779cf3591ba0f07650",
-        "popularity": 0,
-        "duration_ms": 151000,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
-        "explicit": false,
-        "release_date": "1963"
-      },
-      "display_title": "It's the Most Wonderful Time of the Year",
-      "display_artist": "Andy Williams"
-    },
-    {
-      "rank": 24,
-      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
-      "title": "Let It Snow! Let It Snow! Let It Snow!",
-      "artist": "Dean Martin",
-      "daily_streams": 2445069,
-      "total_streams": 12380515,
-      "spotify": {
-        "id": "2uFaJJtFpPDc5Pa95XzTvg",
-        "name": "Let It Snow! Let It Snow! Let It Snow!",
-        "artists": [
-          "Dean Martin"
-        ],
-        "album": "A Winter Romance",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
-        "popularity": 0,
-        "duration_ms": 117146,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
-        "explicit": false,
-        "release_date": "1959-01-01"
-      },
-      "display_title": "Let It Snow! Let It Snow! Let It Snow!",
-      "display_artist": "Dean Martin"
-    },
-    {
-      "rank": 25,
-      "track_id": "1LiN0Z98FkR1t0m8KmLcAH",
-      "title": "Amanece",
-      "artist": "Anuel AA",
-      "daily_streams": 2412602,
-      "total_streams": 9576147,
-      "spotify": {
-        "id": "1LiN0Z98FkR1t0m8KmLcAH",
-        "name": "Amanece",
-        "artists": [
-          "Anuel AA",
-          "Haze"
-        ],
-        "album": "Amanece",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
-        "popularity": 0,
-        "duration_ms": 190004,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
-        "explicit": false,
-        "release_date": "2018-12-14"
-      },
-      "display_title": "Amanece",
-      "display_artist": "Anuel AA, Haze"
-    },
-    {
-      "rank": 26,
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "artist": "Michael Bubl\u00c3\u00a9",
-      "daily_streams": 2393525,
-      "total_streams": 13078943,
-      "spotify": {
-        "id": "1rv46mRwDqMEhOBZ7vODg3",
-        "name": "It's Beginning to Look a Lot like Christmas",
-        "artists": [
-          "Michael Bubl\u00e9"
-        ],
-        "album": "Christmas (Deluxe Special Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b601df2f604eabf6f1302337",
-        "popularity": 0,
-        "duration_ms": 207199,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
-        "explicit": false,
-        "release_date": "2011-10-24"
-      },
-      "display_title": "It's Beginning to Look a Lot like Christmas",
-      "display_artist": "Michael Bubl\u00e9"
-    },
-    {
-      "rank": 27,
-      "track_id": "6S1w1u1J8fldyPXuje4AGw",
-      "title": "Bichote",
-      "artist": "Anuel AA",
-      "daily_streams": 2385917,
-      "total_streams": 2385917,
-      "spotify": {
-        "id": "6S1w1u1J8fldyPXuje4AGw",
-        "name": "Bichote",
-        "artists": [
-          "Anuel AA"
-        ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-        "popularity": 0,
-        "duration_ms": 200869,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw",
-        "explicit": true,
-        "release_date": "2026-11-26"
-      },
-      "display_title": "Bichote",
-      "display_artist": "Anuel AA"
-    },
-    {
-      "rank": 28,
-      "track_id": "2009X8GyWTqyxIdzAEYW6N",
-      "title": "The One That Got Away",
-      "artist": "Katy Perry",
-      "daily_streams": 2382365,
-      "total_streams": 17604003,
-      "spotify": {
-        "id": "2009X8GyWTqyxIdzAEYW6N",
-        "name": "The One That Got Away",
-        "artists": [
-          "Katy Perry"
-        ],
-        "album": "Teenage Dream",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
-        "popularity": 0,
-        "duration_ms": 227333,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
-        "explicit": false,
-        "release_date": "2010-01-01"
-      },
-      "display_title": "The One That Got Away",
-      "display_artist": "Katy Perry"
-    },
-    {
-      "rank": 29,
-      "track_id": "48m48t4jXHpMbo805OOaj1",
-      "title": "Se Toco El T#tito Con Mi Gl*ck",
-      "artist": "Anuel AA",
-      "daily_streams": 2348102,
-      "total_streams": 6975469,
-      "spotify": {
-        "id": "48m48t4jXHpMbo805OOaj1",
-        "name": "Se Toco El T#tito Con Mi Gl*ck",
-        "artists": [
-          "Anuel AA"
-        ],
-        "album": "Se Toco El T#tito Con Mi Gl*ck",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2737cc0a2be75edc67d718db714",
-        "popularity": 0,
-        "duration_ms": 261818,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/48m48t4jXHpMbo805OOaj1",
-        "explicit": true,
-        "release_date": "2026-11-20"
-      },
-      "display_title": "Se Toco El T#tito Con Mi Gl*ck",
-      "display_artist": "Anuel AA"
-    },
-    {
-      "rank": 30,
       "track_id": "3qCeq0rWK67SoBDgFd2sId",
       "title": "Feliz Navidad",
       "artist": "Jos\u00c3\u00a9 Feliciano",
-      "daily_streams": 2341553,
-      "total_streams": 11679229,
+      "daily_streams": 3059613,
+      "total_streams": 13202347,
       "spotify": {
         "id": "3qCeq0rWK67SoBDgFd2sId",
         "name": "Feliz Navidad",
@@ -767,37 +461,187 @@
       "display_artist": "Jos\u00e9 Feliciano"
     },
     {
-      "rank": 31,
-      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
-      "title": "Great Expectation",
-      "artist": "SIENNA SPIRO",
-      "daily_streams": 2332163,
-      "total_streams": 15140164,
+      "rank": 19,
+      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
+      "title": "Nicole Kidman",
+      "artist": "AD\u00c3\u0089LA",
+      "daily_streams": 2885501,
+      "total_streams": 21083332,
       "spotify": {
-        "id": "7ujApz6iFP3PmKIDGcaGbe",
-        "name": "Great Expectation",
+        "id": "70cHKK8bHAfJrOGVnfRG9J",
+        "name": "Nicole Kidman",
         "artists": [
-          "SIENNA SPIRO"
+          "AD\u00c9LA"
         ],
-        "album": "Visitor",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+        "album": "PRIMA",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
         "popularity": 0,
-        "duration_ms": 173975,
+        "duration_ms": 181270,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-        "explicit": false,
-        "release_date": "2026-07-02"
+        "spotify_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+        "explicit": true,
+        "release_date": "2026-09-04"
       },
-      "display_title": "Great Expectation",
-      "display_artist": "SIENNA SPIRO"
+      "display_title": "Nicole Kidman",
+      "display_artist": "AD\u00c9LA"
     },
     {
-      "rank": 32,
+      "rank": 20,
+      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "title": "Ain't In LA",
+      "artist": "AD\u00c3\u0089LA",
+      "daily_streams": 2759650,
+      "total_streams": 19886163,
+      "spotify": {
+        "id": "6U9VpmP3dEinuezxCJ2Zg9",
+        "name": "Ain't In LA",
+        "artists": [
+          "AD\u00c9LA"
+        ],
+        "album": "PRIMA",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+        "popularity": 0,
+        "duration_ms": 184927,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+        "explicit": true,
+        "release_date": "2026-09-04"
+      },
+      "display_title": "Ain't In LA",
+      "display_artist": "AD\u00c9LA"
+    },
+    {
+      "rank": 21,
+      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "daily_streams": 2738767,
+      "total_streams": 11906078,
+      "spotify": {
+        "id": "7fUYUcWy853HS8YJn0b3Sr",
+        "name": "Sleigh Ride",
+        "artists": [
+          "The Ronettes"
+        ],
+        "album": "Sleigh Ride",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
+        "popularity": 0,
+        "duration_ms": 181266,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+        "explicit": false,
+        "release_date": "2020-12-04"
+      },
+      "display_title": "Sleigh Ride",
+      "display_artist": "The Ronettes"
+    },
+    {
+      "rank": 22,
+      "track_id": "7qjZnBKE73H4Oxkopwulqe",
+      "title": "back to friends",
+      "artist": "sombr",
+      "daily_streams": 2555700,
+      "total_streams": 18037878,
+      "spotify": {
+        "id": "7qjZnBKE73H4Oxkopwulqe",
+        "name": "back to friends",
+        "artists": [
+          "sombr"
+        ],
+        "album": "I Barely Know Her",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
+        "popularity": 0,
+        "duration_ms": 199032,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
+        "explicit": false,
+        "release_date": "2025-08-22"
+      },
+      "display_title": "back to friends",
+      "display_artist": "sombr"
+    },
+    {
+      "rank": 23,
+      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "daily_streams": 2419050,
+      "total_streams": 11194496,
+      "spotify": {
+        "id": "47ohYW8e7dxCYn9qbUMBCI",
+        "name": "Christmas (Baby Please Come Home)",
+        "artists": [
+          "Darlene Love"
+        ],
+        "album": "Christmas (Baby, Please Come Home)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
+        "popularity": 0,
+        "duration_ms": 166453,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+        "explicit": false,
+        "release_date": "2020-12-04"
+      },
+      "display_title": "Christmas (Baby Please Come Home)",
+      "display_artist": "Darlene Love"
+    },
+    {
+      "rank": 24,
+      "track_id": "2009X8GyWTqyxIdzAEYW6N",
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "daily_streams": 2371483,
+      "total_streams": 17293239,
+      "spotify": {
+        "id": "2009X8GyWTqyxIdzAEYW6N",
+        "name": "The One That Got Away",
+        "artists": [
+          "Katy Perry"
+        ],
+        "album": "Teenage Dream",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
+        "popularity": 0,
+        "duration_ms": 227333,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+        "explicit": false,
+        "release_date": "2010-01-01"
+      },
+      "display_title": "The One That Got Away",
+      "display_artist": "Katy Perry"
+    },
+    {
+      "rank": 25,
+      "track_id": "6tjituizSxwSmBB5vtgHZE",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bubl\u00c3\u00a9",
+      "daily_streams": 2340097,
+      "total_streams": 10834478,
+      "spotify": {
+        "id": "6tjituizSxwSmBB5vtgHZE",
+        "name": "Holly Jolly Christmas",
+        "artists": [
+          "Michael Bubl\u00e9"
+        ],
+        "album": "Christmas",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+        "popularity": 0,
+        "duration_ms": 119786,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
+        "explicit": false,
+        "release_date": "2011-10-24"
+      },
+      "display_title": "Holly Jolly Christmas",
+      "display_artist": "Michael Bubl\u00e9"
+    },
+    {
+      "rank": 26,
       "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "title": "Beauty And A Beat",
       "artist": "Justin Bieber",
-      "daily_streams": 2291242,
-      "total_streams": 16434861,
+      "daily_streams": 2331512,
+      "total_streams": 16214610,
       "spotify": {
         "id": "6QFCMUUq1T2Vf5sFUXcuQ7",
         "name": "Beauty And A Beat",
@@ -818,37 +662,37 @@
       "display_artist": "Justin Bieber, Nicki Minaj"
     },
     {
-      "rank": 33,
-      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "title": "Earrings",
-      "artist": "Malcolm Todd",
-      "daily_streams": 2288928,
-      "total_streams": 17182432,
+      "rank": 27,
+      "track_id": "7xapw9Oy21WpfEcib2ErSA",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "daily_streams": 2303103,
+      "total_streams": 11327457,
       "spotify": {
-        "id": "0eAuGrXyGFYwur9ARUe7LJ",
-        "name": "Earrings",
+        "id": "7xapw9Oy21WpfEcib2ErSA",
+        "name": "Mistletoe",
         "artists": [
-          "Malcolm Todd"
+          "Justin Bieber"
         ],
-        "album": "Sweet Boy",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
+        "album": "Under The Mistletoe (Deluxe Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
         "popularity": 0,
-        "duration_ms": 151500,
+        "duration_ms": 182946,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+        "spotify_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
         "explicit": false,
-        "release_date": "2024-04-05"
+        "release_date": "2011-01-01"
       },
-      "display_title": "Earrings",
-      "display_artist": "Malcolm Todd"
+      "display_title": "Mistletoe",
+      "display_artist": "Justin Bieber"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "track_id": "49j6SvuvWfbEKZKzsHCdLJ",
       "title": "stupid song",
       "artist": "Olivia Rodrigo",
-      "daily_streams": 2278159,
-      "total_streams": 16243475,
+      "daily_streams": 2285439,
+      "total_streams": 16263424,
       "spotify": {
         "id": "49j6SvuvWfbEKZKzsHCdLJ",
         "name": "stupid song",
@@ -868,12 +712,37 @@
       "display_artist": "Olivia Rodrigo"
     },
     {
-      "rank": 35,
+      "rank": 29,
+      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "daily_streams": 2267898,
+      "total_streams": 16882555,
+      "spotify": {
+        "id": "0eAuGrXyGFYwur9ARUe7LJ",
+        "name": "Earrings",
+        "artists": [
+          "Malcolm Todd"
+        ],
+        "album": "Sweet Boy",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
+        "popularity": 0,
+        "duration_ms": 151500,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+        "explicit": false,
+        "release_date": "2024-04-05"
+      },
+      "display_title": "Earrings",
+      "display_artist": "Malcolm Todd"
+    },
+    {
+      "rank": 30,
       "track_id": "4WFgvKVfEhb3IUAFGrutTR",
       "title": "Love Me Not",
       "artist": "Ravyn Lenae",
-      "daily_streams": 2174049,
-      "total_streams": 14474354,
+      "daily_streams": 2219642,
+      "total_streams": 14640154,
       "spotify": {
         "id": "4WFgvKVfEhb3IUAFGrutTR",
         "name": "Love Me Not",
@@ -893,38 +762,214 @@
       "display_artist": "Ravyn Lenae"
     },
     {
-      "rank": 36,
-      "track_id": "1mKXFLRA179hdOWQBwUk9e",
-      "title": "Just Give Me a Reason",
-      "artist": "P!nk",
-      "daily_streams": 2172976,
-      "total_streams": 16259937,
+      "rank": 31,
+      "track_id": "1LiN0Z98FkR1t0m8KmLcAH",
+      "title": "Amanece",
+      "artist": "Anuel AA",
+      "daily_streams": 2203583,
+      "total_streams": 10583867,
       "spotify": {
-        "id": "1mKXFLRA179hdOWQBwUk9e",
-        "name": "Just Give Me a Reason (feat. Nate Ruess)",
+        "id": "1LiN0Z98FkR1t0m8KmLcAH",
+        "name": "Amanece",
         "artists": [
-          "P!nk",
-          "Nate Ruess"
+          "Anuel AA",
+          "Haze"
         ],
-        "album": "The Truth About Love",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
+        "album": "Amanece",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
         "popularity": 0,
-        "duration_ms": 242721,
+        "duration_ms": 190004,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
+        "spotify_url": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
         "explicit": false,
-        "release_date": "2012-09-18"
+        "release_date": "2018-12-14"
       },
-      "display_title": "Just Give Me a Reason (feat. Nate Ruess)",
-      "display_artist": "P!nk, Nate Ruess"
+      "display_title": "Amanece",
+      "display_artist": "Anuel AA, Haze"
+    },
+    {
+      "rank": 32,
+      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "daily_streams": 2202496,
+      "total_streams": 15226959,
+      "spotify": {
+        "id": "7ujApz6iFP3PmKIDGcaGbe",
+        "name": "Great Expectation",
+        "artists": [
+          "SIENNA SPIRO"
+        ],
+        "album": "Visitor",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+        "popularity": 0,
+        "duration_ms": 173975,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+        "explicit": false,
+        "release_date": "2026-07-02"
+      },
+      "display_title": "Great Expectation",
+      "display_artist": "SIENNA SPIRO"
+    },
+    {
+      "rank": 33,
+      "track_id": "4rKEWNZrYYo66knSxFxE2J",
+      "title": "Vuelve",
+      "artist": "Anuel AA",
+      "daily_streams": 2165738,
+      "total_streams": 11304003,
+      "spotify": {
+        "id": "4rKEWNZrYYo66knSxFxE2J",
+        "name": "Vuelve",
+        "artists": [
+          "Anuel AA"
+        ],
+        "album": "Vuelve",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273a9bee9857e7d25a7fc6daff6",
+        "popularity": 0,
+        "duration_ms": 290372,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4rKEWNZrYYo66knSxFxE2J",
+        "explicit": true,
+        "release_date": "2026-10-09"
+      },
+      "display_title": "Vuelve",
+      "display_artist": "Anuel AA"
+    },
+    {
+      "rank": 34,
+      "track_id": "1uDn0nbzeGPVw97jp7SvzR",
+      "title": "P\u00c3\u00b3s - Ao Vivo",
+      "artist": "Felipe e Rodrigo",
+      "daily_streams": 2161102,
+      "total_streams": 12549047,
+      "spotify": {
+        "id": "1uDn0nbzeGPVw97jp7SvzR",
+        "name": "P\u00f3s - Ao Vivo",
+        "artists": [
+          "Felipe e Rodrigo"
+        ],
+        "album": "P\u00f3s (Ao Vivo)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c5a6ec393f8a3827c3f3312e",
+        "popularity": 0,
+        "duration_ms": 175577,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR",
+        "explicit": false,
+        "release_date": "2026-10-08"
+      },
+      "display_title": "P\u00f3s - Ao Vivo",
+      "display_artist": "Felipe e Rodrigo"
+    },
+    {
+      "rank": 35,
+      "track_id": "3qhlB30KknSejmIvZZLjOD",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "daily_streams": 2158805,
+      "total_streams": 14539575,
+      "spotify": {
+        "id": "3qhlB30KknSejmIvZZLjOD",
+        "name": "End of Beginning",
+        "artists": [
+          "Djo"
+        ],
+        "album": "DECIDE",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
+        "popularity": 0,
+        "duration_ms": 159245,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
+        "explicit": false,
+        "release_date": "2022-09-16"
+      },
+      "display_title": "End of Beginning",
+      "display_artist": "Djo"
+    },
+    {
+      "rank": 36,
+      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "daily_streams": 2148454,
+      "total_streams": 14938528,
+      "spotify": {
+        "id": "1qbmS6ep2hbBRaEZFpn7BX",
+        "name": "Man I Need",
+        "artists": [
+          "Olivia Dean"
+        ],
+        "album": "Man I Need",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+        "popularity": 0,
+        "duration_ms": 184000,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+        "explicit": false,
+        "release_date": "2025-08-15"
+      },
+      "display_title": "Man I Need",
+      "display_artist": "Olivia Dean"
     },
     {
       "rank": 37,
+      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "daily_streams": 2147811,
+      "total_streams": 14486470,
+      "spotify": {
+        "id": "7scFxt9VhL4FJwuPSfRlfN",
+        "name": "Choosin' Texas",
+        "artists": [
+          "Ella Langley"
+        ],
+        "album": "Dandelion",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87",
+        "popularity": 0,
+        "duration_ms": 231746,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
+        "explicit": false,
+        "release_date": "2026-04-10"
+      },
+      "display_title": "Choosin' Texas",
+      "display_artist": "Ella Langley"
+    },
+    {
+      "rank": 38,
+      "track_id": "30YpKShBDGUAGfUx2BfVIb",
+      "title": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "daily_streams": 2146555,
+      "total_streams": 11274749,
+      "spotify": {
+        "id": "30YpKShBDGUAGfUx2BfVIb",
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "artists": [
+          "Travis Scott",
+          "Grand Theft Auto VI"
+        ],
+        "album": "Burn This Shit Down (from GTAVI: The Album)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+        "popularity": 0,
+        "duration_ms": 260000,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
+        "explicit": true,
+        "release_date": "2026-11-19"
+      },
+      "display_title": "Burn This Shit Down (from GTAVI: The Album)",
+      "display_artist": "Travis Scott, Grand Theft Auto VI"
+    },
+    {
+      "rank": 39,
       "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
       "title": "Die With A Smile",
       "artist": "Lady Gaga",
-      "daily_streams": 2170700,
-      "total_streams": 14766619,
+      "daily_streams": 2143702,
+      "total_streams": 14780765,
       "spotify": {
         "id": "7so0lgd0zP2Sbgs2d7a1SZ",
         "name": "Die With A Smile",
@@ -945,37 +990,38 @@
       "display_artist": "Lady Gaga, Bruno Mars"
     },
     {
-      "rank": 38,
-      "track_id": "68lbSrXDORS51pmyjZv712",
-      "title": "SWIM",
-      "artist": "BTS",
-      "daily_streams": 2116936,
-      "total_streams": 14584938,
+      "rank": 40,
+      "track_id": "1mKXFLRA179hdOWQBwUk9e",
+      "title": "Just Give Me a Reason",
+      "artist": "P!nk",
+      "daily_streams": 2124398,
+      "total_streams": 15847148,
       "spotify": {
-        "id": "68lbSrXDORS51pmyjZv712",
-        "name": "SWIM",
+        "id": "1mKXFLRA179hdOWQBwUk9e",
+        "name": "Just Give Me a Reason (feat. Nate Ruess)",
         "artists": [
-          "BTS"
+          "P!nk",
+          "Nate Ruess"
         ],
-        "album": "ARIRANG",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
+        "album": "The Truth About Love",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
         "popularity": 0,
-        "duration_ms": 159007,
+        "duration_ms": 242721,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+        "spotify_url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
         "explicit": false,
-        "release_date": "2026-03-20"
+        "release_date": "2012-09-18"
       },
-      "display_title": "SWIM",
-      "display_artist": "BTS"
+      "display_title": "Just Give Me a Reason (feat. Nate Ruess)",
+      "display_artist": "P!nk, Nate Ruess"
     },
     {
-      "rank": 39,
+      "rank": 41,
       "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
       "title": "Sweater Weather",
       "artist": "The Neighbourhood",
-      "daily_streams": 2116290,
-      "total_streams": 15116319,
+      "daily_streams": 2080522,
+      "total_streams": 15016244,
       "spotify": {
         "id": "2QjOHCTQ1Jl3zawyYOpxh6",
         "name": "Sweater Weather",
@@ -995,62 +1041,62 @@
       "display_artist": "The Neighbourhood"
     },
     {
-      "rank": 40,
-      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "daily_streams": 2110988,
-      "total_streams": 15100914,
-      "spotify": {
-        "id": "1qbmS6ep2hbBRaEZFpn7BX",
-        "name": "Man I Need",
-        "artists": [
-          "Olivia Dean"
-        ],
-        "album": "Man I Need",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
-        "popularity": 0,
-        "duration_ms": 184000,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
-        "explicit": false,
-        "release_date": "2025-08-15"
-      },
-      "display_title": "Man I Need",
-      "display_artist": "Olivia Dean"
-    },
-    {
-      "rank": 41,
-      "track_id": "3qhlB30KknSejmIvZZLjOD",
-      "title": "End of Beginning",
-      "artist": "Djo",
-      "daily_streams": 2105279,
-      "total_streams": 14380071,
-      "spotify": {
-        "id": "3qhlB30KknSejmIvZZLjOD",
-        "name": "End of Beginning",
-        "artists": [
-          "Djo"
-        ],
-        "album": "DECIDE",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
-        "popularity": 0,
-        "duration_ms": 159245,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
-        "explicit": false,
-        "release_date": "2022-09-16"
-      },
-      "display_title": "End of Beginning",
-      "display_artist": "Djo"
-    },
-    {
       "rank": 42,
+      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
+      "title": "Merry Christmas Everyone",
+      "artist": "Shakin' Stevens",
+      "daily_streams": 2053666,
+      "total_streams": 5867288,
+      "spotify": {
+        "id": "2TE4xW3ImvpltVU0cPcKUn",
+        "name": "Merry Christmas Everyone",
+        "artists": [
+          "Shakin' Stevens"
+        ],
+        "album": "Merry Christmas Everyone",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273d962f3b4235f8c6429a829fb",
+        "popularity": 0,
+        "duration_ms": 220160,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+        "explicit": false,
+        "release_date": "1991-11-25"
+      },
+      "display_title": "Merry Christmas Everyone",
+      "display_artist": "Shakin' Stevens"
+    },
+    {
+      "rank": 43,
+      "track_id": "4cqLCCMzG6GQ9Bch2PBzFp",
+      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "artist": "Nat King Cole",
+      "daily_streams": 2044346,
+      "total_streams": 4699791,
+      "spotify": {
+        "id": "4cqLCCMzG6GQ9Bch2PBzFp",
+        "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+        "artists": [
+          "Nat King Cole"
+        ],
+        "album": "The Christmas Song",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273caa6d0adb4c4d72e825f4123",
+        "popularity": 0,
+        "duration_ms": 191640,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp",
+        "explicit": false,
+        "release_date": "2009-01-01"
+      },
+      "display_title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "display_artist": "Nat King Cole"
+    },
+    {
+      "rank": 44,
       "track_id": "6Qyc6fS4DsZjB2mRW9DsQs",
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
-      "daily_streams": 2097789,
-      "total_streams": 14467097,
+      "daily_streams": 2034839,
+      "total_streams": 14423157,
       "spotify": {
         "id": "6Qyc6fS4DsZjB2mRW9DsQs",
         "name": "Iris",
@@ -1070,62 +1116,38 @@
       "display_artist": "The Goo Goo Dolls"
     },
     {
-      "rank": 43,
-      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
-      "title": "Sleigh Ride",
-      "artist": "The Ronettes",
-      "daily_streams": 2084159,
-      "total_streams": 10566959,
-      "spotify": {
-        "id": "7fUYUcWy853HS8YJn0b3Sr",
-        "name": "Sleigh Ride",
-        "artists": [
-          "The Ronettes"
-        ],
-        "album": "Sleigh Ride",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
-        "popularity": 0,
-        "duration_ms": 181266,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
-        "explicit": false,
-        "release_date": "2020-12-04"
-      },
-      "display_title": "Sleigh Ride",
-      "display_artist": "The Ronettes"
-    },
-    {
-      "rank": 44,
-      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "daily_streams": 2055884,
-      "total_streams": 14622307,
-      "spotify": {
-        "id": "7scFxt9VhL4FJwuPSfRlfN",
-        "name": "Choosin' Texas",
-        "artists": [
-          "Ella Langley"
-        ],
-        "album": "Dandelion",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87",
-        "popularity": 0,
-        "duration_ms": 231746,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
-        "explicit": false,
-        "release_date": "2026-04-10"
-      },
-      "display_title": "Choosin' Texas",
-      "display_artist": "Ella Langley"
-    },
-    {
       "rank": 45,
+      "track_id": "27RYrbL6S02LNVhDWVl38b",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "artist": "John Lennon",
+      "daily_streams": 2016521,
+      "total_streams": 5864006,
+      "spotify": {
+        "id": "27RYrbL6S02LNVhDWVl38b",
+        "name": "Happy Xmas (War Is Over) - Remastered 2010",
+        "artists": [
+          "John Lennon",
+          "Yoko Ono"
+        ],
+        "album": "Signature Box",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
+        "popularity": 0,
+        "duration_ms": 214333,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+        "explicit": false,
+        "release_date": "2010-10-05"
+      },
+      "display_title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "display_artist": "John Lennon, Yoko Ono"
+    },
+    {
+      "rank": 46,
       "track_id": "003vvx7Niy0yvhvHt4a68B",
       "title": "Mr. Brightside",
       "artist": "The Killers",
-      "daily_streams": 2020084,
-      "total_streams": 13851635,
+      "daily_streams": 1986988,
+      "total_streams": 13813943,
       "spotify": {
         "id": "003vvx7Niy0yvhvHt4a68B",
         "name": "Mr. Brightside",
@@ -1145,37 +1167,12 @@
       "display_artist": "The Killers"
     },
     {
-      "rank": 46,
-      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
-      "title": "Treat You Better",
-      "artist": "Shawn Mendes",
-      "daily_streams": 2004056,
-      "total_streams": 14131936,
-      "spotify": {
-        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
-        "name": "Treat You Better",
-        "artists": [
-          "Shawn Mendes"
-        ],
-        "album": "Illuminate",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
-        "popularity": 0,
-        "duration_ms": 187973,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
-        "explicit": false,
-        "release_date": "2017-04-20"
-      },
-      "display_title": "Treat You Better",
-      "display_artist": "Shawn Mendes"
-    },
-    {
       "rank": 47,
       "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
       "title": "Self Aware",
       "artist": "Temper City",
-      "daily_streams": 1989481,
-      "total_streams": 14575822,
+      "daily_streams": 1978960,
+      "total_streams": 14305597,
       "spotify": {
         "id": "4qW3BbQAwZsrnu8a3ZRdyT",
         "name": "Self Aware",
@@ -1196,78 +1193,78 @@
     },
     {
       "rank": 48,
-      "track_id": "1uDn0nbzeGPVw97jp7SvzR",
-      "title": "P\u00c3\u00b3s - Ao Vivo",
-      "artist": "Felipe e Rodrigo",
-      "daily_streams": 1975361,
-      "total_streams": 12519625,
+      "track_id": "68lbSrXDORS51pmyjZv712",
+      "title": "SWIM",
+      "artist": "BTS",
+      "daily_streams": 1947993,
+      "total_streams": 14508411,
       "spotify": {
-        "id": "1uDn0nbzeGPVw97jp7SvzR",
-        "name": "P\u00f3s - Ao Vivo",
+        "id": "68lbSrXDORS51pmyjZv712",
+        "name": "SWIM",
         "artists": [
-          "Felipe e Rodrigo"
+          "BTS"
         ],
-        "album": "P\u00f3s (Ao Vivo)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273c5a6ec393f8a3827c3f3312e",
+        "album": "ARIRANG",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
         "popularity": 0,
-        "duration_ms": 175577,
+        "duration_ms": 159007,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR",
+        "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
         "explicit": false,
-        "release_date": "2026-10-08"
+        "release_date": "2026-03-20"
       },
-      "display_title": "P\u00f3s - Ao Vivo",
-      "display_artist": "Felipe e Rodrigo"
+      "display_title": "SWIM",
+      "display_artist": "BTS"
     },
     {
       "rank": 49,
-      "track_id": "0wzp82UN0YQMpEvgAXIGvX",
-      "title": "Drogas y Depresion",
-      "artist": "Anuel AA",
-      "daily_streams": 1954765,
-      "total_streams": 1954765,
+      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "daily_streams": 1946313,
+      "total_streams": 14018343,
       "spotify": {
-        "id": "0wzp82UN0YQMpEvgAXIGvX",
-        "name": "Drogas y Depresion",
+        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
+        "name": "Treat You Better",
         "artists": [
-          "Anuel AA"
+          "Shawn Mendes"
         ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
+        "album": "Illuminate",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
         "popularity": 0,
-        "duration_ms": 181395,
+        "duration_ms": 187973,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0wzp82UN0YQMpEvgAXIGvX",
-        "explicit": true,
-        "release_date": "2026-11-26"
+        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
+        "explicit": false,
+        "release_date": "2017-04-20"
       },
-      "display_title": "Drogas y Depresion",
-      "display_artist": "Anuel AA"
+      "display_title": "Treat You Better",
+      "display_artist": "Shawn Mendes"
     },
     {
       "rank": 50,
-      "track_id": "0QPdjsMOUhwouq1NS3HwfQ",
-      "title": "Coming Up Roses",
-      "artist": "Harry Styles",
-      "daily_streams": 1948492,
-      "total_streams": 13444959,
+      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
+      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "artist": "Paul McCartney",
+      "daily_streams": 1920847,
+      "total_streams": 5661516,
       "spotify": {
-        "id": "0QPdjsMOUhwouq1NS3HwfQ",
-        "name": "Coming Up Roses",
+        "id": "1SV1fxF65n9NhRHp3KlBuu",
+        "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
         "artists": [
-          "Harry Styles"
+          "Paul McCartney"
         ],
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+        "album": "McCartney II (Special Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
         "popularity": 0,
-        "duration_ms": 248866,
+        "duration_ms": 227653,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+        "spotify_url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
         "explicit": false,
-        "release_date": "2026-03-06"
+        "release_date": "1980-05-16"
       },
-      "display_title": "Coming Up Roses",
-      "display_artist": "Harry Styles"
+      "display_title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "display_artist": "Paul McCartney"
     }
   ]
 }
