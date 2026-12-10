@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "kworb.net global_daily + spotify-web-api",
   "track_count": 50,
   "tracks": [
@@ -1087,13 +1087,13 @@
           "Davi Motta",
           "Iguzin",
           "Mc Davi",
-          "Gaab",
           "MC Dricka",
           "MC Mari",
-          "Mc Lele JP"
+          "Mc Lele JP",
+          "Gaab"
         ],
         "album": "Resenha 011",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273be518d595c8ca62de5043650",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c92c4e9886cd10bc559149e9",
         "popularity": 0,
         "duration_ms": 489489,
         "preview_url": null,
@@ -1102,7 +1102,7 @@
         "release_date": "2026-11-26"
       },
       "display_title": "Resenha 011",
-      "display_artist": "DG e Batid\u00e3o Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, Gaab, MC Dricka, MC Mari, Mc Lele JP"
+      "display_artist": "DG e Batid\u00e3o Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, MC Dricka, MC Mari, Mc Lele JP, Gaab"
     },
     {
       "rank": 44,
