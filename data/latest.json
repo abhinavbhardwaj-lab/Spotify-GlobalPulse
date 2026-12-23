@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "kworb.net global_daily + spotify-web-api",
   "track_count": 50,
   "tracks": [
@@ -8,8 +8,8 @@
       "track_id": "2FRnf9qhLbvw8fu4IBXx78",
       "title": "Last Christmas",
       "artist": "Wham!",
-      "daily_streams": 8467105,
-      "total_streams": 51506555,
+      "daily_streams": 7867130,
+      "total_streams": 53411312,
       "spotify": {
         "id": "2FRnf9qhLbvw8fu4IBXx78",
         "name": "Last Christmas",
@@ -33,8 +33,8 @@
       "track_id": "0bYg9bo50gSsH3LtXe2SQn",
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
-      "daily_streams": 8218730,
-      "total_streams": 48963949,
+      "daily_streams": 7577484,
+      "total_streams": 50898052,
       "spotify": {
         "id": "0bYg9bo50gSsH3LtXe2SQn",
         "name": "All I Want for Christmas Is You",
@@ -58,8 +58,8 @@
       "track_id": "2EjXfH91m7f8HiJN1yQg97",
       "title": "Rockin' Around The Christmas Tree",
       "artist": "Brenda Lee",
-      "daily_streams": 6392067,
-      "total_streams": 38415292,
+      "daily_streams": 5848015,
+      "total_streams": 39839433,
       "spotify": {
         "id": "2EjXfH91m7f8HiJN1yQg97",
         "name": "Rockin' Around The Christmas Tree",
@@ -83,8 +83,8 @@
       "track_id": "7vQbuQcyTflfCIOu3Uzzya",
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
-      "daily_streams": 6140005,
-      "total_streams": 37692783,
+      "daily_streams": 5610226,
+      "total_streams": 38811645,
       "spotify": {
         "id": "7vQbuQcyTflfCIOu3Uzzya",
         "name": "Jingle Bell Rock",
@@ -108,8 +108,8 @@
       "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
       "title": "Snowman",
       "artist": "Sia",
-      "daily_streams": 5846562,
-      "total_streams": 34313099,
+      "daily_streams": 5433457,
+      "total_streams": 35855911,
       "spotify": {
         "id": "7uoFMmxln0GPXQ0AcCBXRq",
         "name": "Snowman",
@@ -133,8 +133,8 @@
       "track_id": "0lizgQ7Qw35od7CYaoMBZb",
       "title": "Santa Tell Me",
       "artist": "Ariana Grande",
-      "daily_streams": 5524060,
-      "total_streams": 33376364,
+      "daily_streams": 5244253,
+      "total_streams": 34611034,
       "spotify": {
         "id": "0lizgQ7Qw35od7CYaoMBZb",
         "name": "Santa Tell Me",
@@ -158,8 +158,8 @@
       "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
-      "daily_streams": 5361780,
-      "total_streams": 31942156,
+      "daily_streams": 4946831,
+      "total_streams": 33148535,
       "spotify": {
         "id": "3nAp4IvdMPPWEH9uuXFFV5",
         "name": "Underneath the Tree",
@@ -180,36 +180,11 @@
     },
     {
       "rank": 8,
-      "track_id": "3qCeq0rWK67SoBDgFd2sId",
-      "title": "Feliz Navidad",
-      "artist": "Jos\u00c3\u00a9 Feliciano",
-      "daily_streams": 5009957,
-      "total_streams": 28419113,
-      "spotify": {
-        "id": "3qCeq0rWK67SoBDgFd2sId",
-        "name": "Feliz Navidad",
-        "artists": [
-          "Jos\u00e9 Feliciano"
-        ],
-        "album": "My Name Is Jos\u00e9 Feliciano",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
-        "popularity": 0,
-        "duration_ms": 182306,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
-        "explicit": false,
-        "release_date": "2001"
-      },
-      "display_title": "Feliz Navidad",
-      "display_artist": "Jos\u00e9 Feliciano"
-    },
-    {
-      "rank": 9,
       "track_id": "1IcR6RlgvDczfvoWJSSY2A",
       "title": "It's the Most Wonderful Time of the Year",
       "artist": "Andy Williams",
-      "daily_streams": 4572752,
-      "total_streams": 27191349,
+      "daily_streams": 4808690,
+      "total_streams": 28781391,
       "spotify": {
         "id": "1IcR6RlgvDczfvoWJSSY2A",
         "name": "It's the Most Wonderful Time of the Year",
@@ -229,12 +204,37 @@
       "display_artist": "Andy Williams"
     },
     {
+      "rank": 9,
+      "track_id": "3qCeq0rWK67SoBDgFd2sId",
+      "title": "Feliz Navidad",
+      "artist": "Jos\u00c3\u00a9 Feliciano",
+      "daily_streams": 4431432,
+      "total_streams": 29652539,
+      "spotify": {
+        "id": "3qCeq0rWK67SoBDgFd2sId",
+        "name": "Feliz Navidad",
+        "artists": [
+          "Jos\u00e9 Feliciano"
+        ],
+        "album": "My Name Is Jos\u00e9 Feliciano",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
+        "popularity": 0,
+        "duration_ms": 182306,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+        "explicit": false,
+        "release_date": "2001"
+      },
+      "display_title": "Feliz Navidad",
+      "display_artist": "Jos\u00e9 Feliciano"
+    },
+    {
       "rank": 10,
       "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
-      "daily_streams": 4540311,
-      "total_streams": 26380671,
+      "daily_streams": 4086552,
+      "total_streams": 27257683,
       "spotify": {
         "id": "2uFaJJtFpPDc5Pa95XzTvg",
         "name": "Let It Snow! Let It Snow! Let It Snow!",
@@ -258,8 +258,8 @@
       "track_id": "7fUYUcWy853HS8YJn0b3Sr",
       "title": "Sleigh Ride",
       "artist": "The Ronettes",
-      "daily_streams": 4458426,
-      "total_streams": 25792515,
+      "daily_streams": 4069120,
+      "total_streams": 26773146,
       "spotify": {
         "id": "7fUYUcWy853HS8YJn0b3Sr",
         "name": "Sleigh Ride",
@@ -280,87 +280,11 @@
     },
     {
       "rank": 12,
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "artist": "Michael Bubl\u00c3\u00a9",
-      "daily_streams": 4435779,
-      "total_streams": 25978692,
-      "spotify": {
-        "id": "1rv46mRwDqMEhOBZ7vODg3",
-        "name": "It's Beginning to Look a Lot like Christmas",
-        "artists": [
-          "Michael Bubl\u00e9"
-        ],
-        "album": "Christmas (Deluxe Special Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b601df2f604eabf6f1302337",
-        "popularity": 0,
-        "duration_ms": 207199,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
-        "explicit": false,
-        "release_date": "2011-10-24"
-      },
-      "display_title": "It's Beginning to Look a Lot like Christmas",
-      "display_artist": "Michael Bubl\u00e9"
-    },
-    {
-      "rank": 13,
-      "track_id": "6tjituizSxwSmBB5vtgHZE",
-      "title": "Holly Jolly Christmas",
-      "artist": "Michael Bubl\u00c3\u00a9",
-      "daily_streams": 4065741,
-      "total_streams": 23368999,
-      "spotify": {
-        "id": "6tjituizSxwSmBB5vtgHZE",
-        "name": "Holly Jolly Christmas",
-        "artists": [
-          "Michael Bubl\u00e9"
-        ],
-        "album": "Christmas",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
-        "popularity": 0,
-        "duration_ms": 119786,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
-        "explicit": false,
-        "release_date": "2011-10-24"
-      },
-      "display_title": "Holly Jolly Christmas",
-      "display_artist": "Michael Bubl\u00e9"
-    },
-    {
-      "rank": 14,
-      "track_id": "27RYrbL6S02LNVhDWVl38b",
-      "title": "Happy Xmas (War Is Over) - Remastered 2010",
-      "artist": "John Lennon",
-      "daily_streams": 3673738,
-      "total_streams": 21045937,
-      "spotify": {
-        "id": "27RYrbL6S02LNVhDWVl38b",
-        "name": "Happy Xmas (War Is Over) - Remastered 2010",
-        "artists": [
-          "John Lennon",
-          "Yoko Ono"
-        ],
-        "album": "Signature Box",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
-        "popularity": 0,
-        "duration_ms": 214333,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
-        "explicit": false,
-        "release_date": "2010-10-05"
-      },
-      "display_title": "Happy Xmas (War Is Over) - Remastered 2010",
-      "display_artist": "John Lennon, Yoko Ono"
-    },
-    {
-      "rank": 15,
       "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
       "title": "Stop The Wedding!",
       "artist": "Ashe",
-      "daily_streams": 3670898,
-      "total_streams": 28652911,
+      "daily_streams": 4024226,
+      "total_streams": 28444691,
       "spotify": {
         "id": "7MOO89Qv9AV7VZkt5mcqA8",
         "name": "Stop The Wedding!",
@@ -380,87 +304,87 @@
       "display_artist": "Ashe"
     },
     {
+      "rank": 13,
+      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artist": "Michael Bubl\u00c3\u00a9",
+      "daily_streams": 4019058,
+      "total_streams": 26986355,
+      "spotify": {
+        "id": "1rv46mRwDqMEhOBZ7vODg3",
+        "name": "It's Beginning to Look a Lot like Christmas",
+        "artists": [
+          "Michael Bubl\u00e9"
+        ],
+        "album": "Christmas (Deluxe Special Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b601df2f604eabf6f1302337",
+        "popularity": 0,
+        "duration_ms": 207199,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+        "explicit": false,
+        "release_date": "2011-10-24"
+      },
+      "display_title": "It's Beginning to Look a Lot like Christmas",
+      "display_artist": "Michael Bubl\u00e9"
+    },
+    {
+      "rank": 14,
+      "track_id": "5TD9DWILo3k2FG7GmxyXML",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "daily_streams": 3757092,
+      "total_streams": 18458226,
+      "spotify": {
+        "id": "5TD9DWILo3k2FG7GmxyXML",
+        "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+        "artists": [
+          "SIENNA SPIRO"
+        ],
+        "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+        "popularity": 0,
+        "duration_ms": 170718,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+        "explicit": false,
+        "release_date": "2026-12-04"
+      },
+      "display_title": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "display_artist": "SIENNA SPIRO"
+    },
+    {
+      "rank": 15,
+      "track_id": "6tjituizSxwSmBB5vtgHZE",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bubl\u00c3\u00a9",
+      "daily_streams": 3711626,
+      "total_streams": 24428087,
+      "spotify": {
+        "id": "6tjituizSxwSmBB5vtgHZE",
+        "name": "Holly Jolly Christmas",
+        "artists": [
+          "Michael Bubl\u00e9"
+        ],
+        "album": "Christmas",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+        "popularity": 0,
+        "duration_ms": 119786,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
+        "explicit": false,
+        "release_date": "2011-10-24"
+      },
+      "display_title": "Holly Jolly Christmas",
+      "display_artist": "Michael Bubl\u00e9"
+    },
+    {
       "rank": 16,
-      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
-      "title": "Christmas (Baby Please Come Home)",
-      "artist": "Darlene Love",
-      "daily_streams": 3611813,
-      "total_streams": 20993342,
-      "spotify": {
-        "id": "47ohYW8e7dxCYn9qbUMBCI",
-        "name": "Christmas (Baby Please Come Home)",
-        "artists": [
-          "Darlene Love"
-        ],
-        "album": "Christmas (Baby, Please Come Home)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
-        "popularity": 0,
-        "duration_ms": 166453,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
-        "explicit": false,
-        "release_date": "2020-12-04"
-      },
-      "display_title": "Christmas (Baby Please Come Home)",
-      "display_artist": "Darlene Love"
-    },
-    {
-      "rank": 17,
-      "track_id": "7xapw9Oy21WpfEcib2ErSA",
-      "title": "Mistletoe",
-      "artist": "Justin Bieber",
-      "daily_streams": 3552222,
-      "total_streams": 21821179,
-      "spotify": {
-        "id": "7xapw9Oy21WpfEcib2ErSA",
-        "name": "Mistletoe",
-        "artists": [
-          "Justin Bieber"
-        ],
-        "album": "Under The Mistletoe (Deluxe Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
-        "popularity": 0,
-        "duration_ms": 182946,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
-        "explicit": false,
-        "release_date": "2011-01-01"
-      },
-      "display_title": "Mistletoe",
-      "display_artist": "Justin Bieber"
-    },
-    {
-      "rank": 18,
-      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
-      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "artist": "Nat King Cole",
-      "daily_streams": 3499305,
-      "total_streams": 20798785,
-      "spotify": {
-        "id": "1fzIMn5fBCUIQuSYqc7VCw",
-        "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-        "artists": [
-          "Nat King Cole"
-        ],
-        "album": "Christmas Hits",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273949c89eb8a7466785716df04",
-        "popularity": 0,
-        "duration_ms": 192160,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
-        "explicit": false,
-        "release_date": "2025-10-17"
-      },
-      "display_title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "display_artist": "Nat King Cole"
-    },
-    {
-      "rank": 19,
       "track_id": "3h5T5JypYU7huFiVYhv1dr",
       "title": "BbY WOW",
       "artist": "KAROL G",
-      "daily_streams": 3479172,
-      "total_streams": 26223263,
+      "daily_streams": 3660612,
+      "total_streams": 26329401,
       "spotify": {
         "id": "3h5T5JypYU7huFiVYhv1dr",
         "name": "BbY WOW",
@@ -482,62 +406,62 @@
       "display_artist": "KAROL G, Judeline, rusowsky"
     },
     {
-      "rank": 20,
-      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
-      "title": "Merry Christmas Everyone",
-      "artist": "Shakin' Stevens",
-      "daily_streams": 3192347,
-      "total_streams": 17772409,
+      "rank": 17,
+      "track_id": "7xapw9Oy21WpfEcib2ErSA",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "daily_streams": 3470077,
+      "total_streams": 22679280,
       "spotify": {
-        "id": "2TE4xW3ImvpltVU0cPcKUn",
-        "name": "Merry Christmas Everyone",
+        "id": "7xapw9Oy21WpfEcib2ErSA",
+        "name": "Mistletoe",
         "artists": [
-          "Shakin' Stevens"
+          "Justin Bieber"
         ],
-        "album": "Merry Christmas Everyone",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273d962f3b4235f8c6429a829fb",
+        "album": "Under The Mistletoe (Deluxe Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
         "popularity": 0,
-        "duration_ms": 220160,
+        "duration_ms": 182946,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+        "spotify_url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
         "explicit": false,
-        "release_date": "1991-11-25"
+        "release_date": "2011-01-01"
       },
-      "display_title": "Merry Christmas Everyone",
-      "display_artist": "Shakin' Stevens"
+      "display_title": "Mistletoe",
+      "display_artist": "Justin Bieber"
     },
     {
-      "rank": 21,
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "title": "The End Of The World",
-      "artist": "SIENNA SPIRO",
-      "daily_streams": 3117214,
-      "total_streams": 16475660,
+      "rank": 18,
+      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "daily_streams": 3429532,
+      "total_streams": 21868672,
       "spotify": {
-        "id": "5TD9DWILo3k2FG7GmxyXML",
-        "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+        "id": "47ohYW8e7dxCYn9qbUMBCI",
+        "name": "Christmas (Baby Please Come Home)",
         "artists": [
-          "SIENNA SPIRO"
+          "Darlene Love"
         ],
-        "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+        "album": "Christmas (Baby, Please Come Home)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
         "popularity": 0,
-        "duration_ms": 170718,
+        "duration_ms": 166453,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+        "spotify_url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
         "explicit": false,
-        "release_date": "2026-12-04"
+        "release_date": "2020-12-04"
       },
-      "display_title": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "display_artist": "SIENNA SPIRO"
+      "display_title": "Christmas (Baby Please Come Home)",
+      "display_artist": "Darlene Love"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "track_id": "55pBIZO1cqoldeqpp5WR7H",
       "title": "the cure",
       "artist": "Olivia Rodrigo",
-      "daily_streams": 3026708,
-      "total_streams": 22935490,
+      "daily_streams": 3271573,
+      "total_streams": 22933599,
       "spotify": {
         "id": "55pBIZO1cqoldeqpp5WR7H",
         "name": "the cure",
@@ -557,37 +481,88 @@
       "display_artist": "Olivia Rodrigo"
     },
     {
-      "rank": 23,
-      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
-      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
-      "artist": "Paul McCartney",
-      "daily_streams": 2982999,
-      "total_streams": 17543172,
+      "rank": 20,
+      "track_id": "27RYrbL6S02LNVhDWVl38b",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "artist": "John Lennon",
+      "daily_streams": 3241996,
+      "total_streams": 21905609,
       "spotify": {
-        "id": "1SV1fxF65n9NhRHp3KlBuu",
-        "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "id": "27RYrbL6S02LNVhDWVl38b",
+        "name": "Happy Xmas (War Is Over) - Remastered 2010",
         "artists": [
-          "Paul McCartney"
+          "John Lennon",
+          "Yoko Ono"
         ],
-        "album": "McCartney II (Special Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+        "album": "Signature Box",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
         "popularity": 0,
-        "duration_ms": 227653,
+        "duration_ms": 214333,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+        "spotify_url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
         "explicit": false,
-        "release_date": "1980-05-16"
+        "release_date": "2010-10-05"
       },
-      "display_title": "Wonderful Christmastime - Edited Version / Remastered 2011",
-      "display_artist": "Paul McCartney"
+      "display_title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "display_artist": "John Lennon, Yoko Ono"
     },
     {
-      "rank": 24,
+      "rank": 21,
+      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
+      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "artist": "Nat King Cole",
+      "daily_streams": 3179817,
+      "total_streams": 21400628,
+      "spotify": {
+        "id": "1fzIMn5fBCUIQuSYqc7VCw",
+        "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+        "artists": [
+          "Nat King Cole"
+        ],
+        "album": "Christmas Hits",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273949c89eb8a7466785716df04",
+        "popularity": 0,
+        "duration_ms": 192160,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
+        "explicit": false,
+        "release_date": "2025-10-17"
+      },
+      "display_title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "display_artist": "Nat King Cole"
+    },
+    {
+      "rank": 22,
+      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "daily_streams": 3061970,
+      "total_streams": 22007322,
+      "spotify": {
+        "id": "1o9mAOmNm3wT2NdyGV1Ard",
+        "name": "Babydoll",
+        "artists": [
+          "Jamie Miller"
+        ],
+        "album": "Babydoll",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
+        "popularity": 0,
+        "duration_ms": 178822,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+        "explicit": false,
+        "release_date": "2026-08-07"
+      },
+      "display_title": "Babydoll",
+      "display_artist": "Jamie Miller"
+    },
+    {
+      "rank": 23,
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "title": "Flower In A Hurricane",
       "artist": "Justice",
-      "daily_streams": 2740513,
-      "total_streams": 23235216,
+      "daily_streams": 3060196,
+      "total_streams": 22756774,
       "spotify": {
         "id": "4HCOHRCSQelz2GPX8iTamO",
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
@@ -611,37 +586,163 @@
       "display_artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard"
     },
     {
-      "rank": 25,
-      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
-      "title": "Babydoll",
-      "artist": "Jamie Miller",
-      "daily_streams": 2739197,
-      "total_streams": 22089397,
+      "rank": 24,
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "daily_streams": 3012938,
+      "total_streams": 21294664,
       "spotify": {
-        "id": "1o9mAOmNm3wT2NdyGV1Ard",
-        "name": "Babydoll",
+        "id": "2sFepQNyl1WjpROruP8bJ0",
+        "name": "Housewife",
         "artists": [
-          "Jamie Miller"
+          "Tate McRae"
         ],
-        "album": "Babydoll",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
+        "album": "Housewife",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
         "popularity": 0,
-        "duration_ms": 178822,
+        "duration_ms": 208810,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+        "spotify_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
         "explicit": false,
-        "release_date": "2026-08-07"
+        "release_date": "2026-10-15"
       },
-      "display_title": "Babydoll",
-      "display_artist": "Jamie Miller"
+      "display_title": "Housewife",
+      "display_artist": "Tate McRae"
+    },
+    {
+      "rank": 25,
+      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "title": "Ain't In LA",
+      "artist": "AD\u00c3\u0089LA",
+      "daily_streams": 2933793,
+      "total_streams": 20481210,
+      "spotify": {
+        "id": "6U9VpmP3dEinuezxCJ2Zg9",
+        "name": "Ain't In LA",
+        "artists": [
+          "AD\u00c9LA"
+        ],
+        "album": "PRIMA",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+        "popularity": 0,
+        "duration_ms": 184927,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+        "explicit": true,
+        "release_date": "2026-09-04"
+      },
+      "display_title": "Ain't In LA",
+      "display_artist": "AD\u00c9LA"
     },
     {
       "rank": 26,
+      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
+      "title": "Merry Christmas Everyone",
+      "artist": "Shakin' Stevens",
+      "daily_streams": 2847796,
+      "total_streams": 18677388,
+      "spotify": {
+        "id": "2TE4xW3ImvpltVU0cPcKUn",
+        "name": "Merry Christmas Everyone",
+        "artists": [
+          "Shakin' Stevens"
+        ],
+        "album": "Merry Christmas Everyone",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273d962f3b4235f8c6429a829fb",
+        "popularity": 0,
+        "duration_ms": 220160,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+        "explicit": false,
+        "release_date": "1991-11-25"
+      },
+      "display_title": "Merry Christmas Everyone",
+      "display_artist": "Shakin' Stevens"
+    },
+    {
+      "rank": 27,
+      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
+      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "artist": "Paul McCartney",
+      "daily_streams": 2708190,
+      "total_streams": 18164960,
+      "spotify": {
+        "id": "1SV1fxF65n9NhRHp3KlBuu",
+        "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "artists": [
+          "Paul McCartney"
+        ],
+        "album": "McCartney II (Special Edition)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+        "popularity": 0,
+        "duration_ms": 227653,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+        "explicit": false,
+        "release_date": "1980-05-16"
+      },
+      "display_title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "display_artist": "Paul McCartney"
+    },
+    {
+      "rank": 28,
+      "track_id": "7qjZnBKE73H4Oxkopwulqe",
+      "title": "back to friends",
+      "artist": "sombr",
+      "daily_streams": 2615768,
+      "total_streams": 18345524,
+      "spotify": {
+        "id": "7qjZnBKE73H4Oxkopwulqe",
+        "name": "back to friends",
+        "artists": [
+          "sombr"
+        ],
+        "album": "I Barely Know Her",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
+        "popularity": 0,
+        "duration_ms": 199032,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
+        "explicit": false,
+        "release_date": "2025-08-22"
+      },
+      "display_title": "back to friends",
+      "display_artist": "sombr"
+    },
+    {
+      "rank": 29,
+      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
+      "title": "Santa, Can\u00e2\u0080\u0099t You Hear Me",
+      "artist": "Kelly Clarkson",
+      "daily_streams": 2566781,
+      "total_streams": 16854840,
+      "spotify": {
+        "id": "2O3MQ6H3gjrIWDcpeTrikT",
+        "name": "Santa, Can\u2019t You Hear Me",
+        "artists": [
+          "Kelly Clarkson",
+          "Ariana Grande"
+        ],
+        "album": "When Christmas Comes Around...",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27357f2f787970d13c57dfc7f4b",
+        "popularity": 0,
+        "duration_ms": 242644,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+        "explicit": false,
+        "release_date": "2021-10-15"
+      },
+      "display_title": "Santa, Can\u2019t You Hear Me",
+      "display_artist": "Kelly Clarkson, Ariana Grande"
+    },
+    {
+      "rank": 30,
       "track_id": "5pgi3SjJBTZWKBZ7wj0ZCc",
       "title": "Resenha 011",
       "artist": "DG e Batid\u00c3\u00a3o Stronda",
-      "daily_streams": 2712147,
-      "total_streams": 18043943,
+      "daily_streams": 2447442,
+      "total_streams": 18101547,
       "spotify": {
         "id": "5pgi3SjJBTZWKBZ7wj0ZCc",
         "name": "Resenha 011",
@@ -672,113 +773,62 @@
       "display_artist": "DG e Batid\u00e3o Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, MC Dricka, MC Mari, Mc Lele JP, Gaab"
     },
     {
-      "rank": 27,
-      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
-      "title": "Santa, Can\u00e2\u0080\u0099t You Hear Me",
-      "artist": "Kelly Clarkson",
-      "daily_streams": 2687090,
-      "total_streams": 16183911,
-      "spotify": {
-        "id": "2O3MQ6H3gjrIWDcpeTrikT",
-        "name": "Santa, Can\u2019t You Hear Me",
-        "artists": [
-          "Kelly Clarkson",
-          "Ariana Grande"
-        ],
-        "album": "When Christmas Comes Around...",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27357f2f787970d13c57dfc7f4b",
-        "popularity": 0,
-        "duration_ms": 242644,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
-        "explicit": false,
-        "release_date": "2021-10-15"
-      },
-      "display_title": "Santa, Can\u2019t You Hear Me",
-      "display_artist": "Kelly Clarkson, Ariana Grande"
-    },
-    {
-      "rank": 28,
-      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
-      "title": "Ain't In LA",
-      "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2686423,
-      "total_streams": 20205176,
-      "spotify": {
-        "id": "6U9VpmP3dEinuezxCJ2Zg9",
-        "name": "Ain't In LA",
-        "artists": [
-          "AD\u00c9LA"
-        ],
-        "album": "PRIMA",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-        "popularity": 0,
-        "duration_ms": 184927,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-        "explicit": true,
-        "release_date": "2026-09-04"
-      },
-      "display_title": "Ain't In LA",
-      "display_artist": "AD\u00c9LA"
-    },
-    {
-      "rank": 29,
-      "track_id": "27qAMKrDdKEs8HDXcvR24R",
-      "title": "Driving Home for Christmas - 2019 Remaster",
-      "artist": "Chris Rea",
-      "daily_streams": 2674390,
-      "total_streams": 14906883,
-      "spotify": {
-        "id": "27qAMKrDdKEs8HDXcvR24R",
-        "name": "Driving Home for Christmas - 2019 Remaster",
-        "artists": [
-          "Chris Rea"
-        ],
-        "album": "Dancing with Strangers (Deluxe Edition, 2019 Remaster)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273952d1b269c3e6db7bf69974b",
-        "popularity": 0,
-        "duration_ms": 241626,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
-        "explicit": false,
-        "release_date": "1987-08-02"
-      },
-      "display_title": "Driving Home for Christmas - 2019 Remaster",
-      "display_artist": "Chris Rea"
-    },
-    {
-      "rank": 30,
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "daily_streams": 2658138,
-      "total_streams": 21356177,
-      "spotify": {
-        "id": "2sFepQNyl1WjpROruP8bJ0",
-        "name": "Housewife",
-        "artists": [
-          "Tate McRae"
-        ],
-        "album": "Housewife",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
-        "popularity": 0,
-        "duration_ms": 208810,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-        "explicit": false,
-        "release_date": "2026-10-15"
-      },
-      "display_title": "Housewife",
-      "display_artist": "Tate McRae"
-    },
-    {
       "rank": 31,
+      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "daily_streams": 2431112,
+      "total_streams": 16716312,
+      "spotify": {
+        "id": "0eAuGrXyGFYwur9ARUe7LJ",
+        "name": "Earrings",
+        "artists": [
+          "Malcolm Todd"
+        ],
+        "album": "Sweet Boy",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
+        "popularity": 0,
+        "duration_ms": 151500,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+        "explicit": false,
+        "release_date": "2024-04-05"
+      },
+      "display_title": "Earrings",
+      "display_artist": "Malcolm Todd"
+    },
+    {
+      "rank": 32,
+      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
+      "title": "Deck The Hall - Remastered 1999",
+      "artist": "Nat King Cole",
+      "daily_streams": 2416070,
+      "total_streams": 15455879,
+      "spotify": {
+        "id": "0gEB9vrVVCyXInp9BTY5Bf",
+        "name": "Deck The Hall - Remastered 1999",
+        "artists": [
+          "Nat King Cole"
+        ],
+        "album": "Christmas Hits",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273949c89eb8a7466785716df04",
+        "popularity": 0,
+        "duration_ms": 68760,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
+        "explicit": false,
+        "release_date": "2025-10-17"
+      },
+      "display_title": "Deck The Hall - Remastered 1999",
+      "display_artist": "Nat King Cole"
+    },
+    {
+      "rank": 33,
       "track_id": "2pXpURmn6zC5ZYDMms6fwa",
       "title": "It's Beginning to Look a Lot Like Christmas",
       "artist": "Perry Como",
-      "daily_streams": 2582584,
-      "total_streams": 15404892,
+      "daily_streams": 2405188,
+      "total_streams": 15960621,
       "spotify": {
         "id": "2pXpURmn6zC5ZYDMms6fwa",
         "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
@@ -800,340 +850,12 @@
       "display_artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra"
     },
     {
-      "rank": 32,
-      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
-      "title": "Deck The Hall - Remastered 1999",
-      "artist": "Nat King Cole",
-      "daily_streams": 2553265,
-      "total_streams": 14623157,
-      "spotify": {
-        "id": "0gEB9vrVVCyXInp9BTY5Bf",
-        "name": "Deck The Hall - Remastered 1999",
-        "artists": [
-          "Nat King Cole"
-        ],
-        "album": "Christmas Hits",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273949c89eb8a7466785716df04",
-        "popularity": 0,
-        "duration_ms": 68760,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
-        "explicit": false,
-        "release_date": "2025-10-17"
-      },
-      "display_title": "Deck The Hall - Remastered 1999",
-      "display_artist": "Nat King Cole"
-    },
-    {
-      "rank": 33,
-      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
-      "title": "Carol of the Bells",
-      "artist": "Mykola Dmytrovych Leontovych",
-      "daily_streams": 2477265,
-      "total_streams": 14224100,
-      "spotify": {
-        "id": "4tHqQMWSqmL6YjXwsqthDI",
-        "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
-        "artists": [
-          "John Williams"
-        ],
-        "album": "Home Alone (Original Motion Picture Soundtrack)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273f497846e25233023ca7cb8b1",
-        "popularity": 0,
-        "duration_ms": 85266,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
-        "explicit": false,
-        "release_date": "1990"
-      },
-      "display_title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
-      "display_artist": "John Williams"
-    },
-    {
       "rank": 34,
-      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
-      "title": "Do They Know It's Christmas? - 1984 Version",
-      "artist": "Band Aid",
-      "daily_streams": 2469876,
-      "total_streams": 14426345,
-      "spotify": {
-        "id": "4Yg2w0P29BBBMixyeNjDtj",
-        "name": "Do They Know It's Christmas? - 1984 Version",
-        "artists": [
-          "Band Aid"
-        ],
-        "album": "Do They Know It\u2019s Christmas?",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273d549b09f0264901929eaa6e8",
-        "popularity": 0,
-        "duration_ms": 222533,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
-        "explicit": false,
-        "release_date": "1984-11-25"
-      },
-      "display_title": "Do They Know It's Christmas? - 1984 Version",
-      "display_artist": "Band Aid"
-    },
-    {
-      "rank": 35,
-      "track_id": "3QIoEi8Enr9uHffwInGIsC",
-      "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
-      "artist": "Eagles",
-      "daily_streams": 2455134,
-      "total_streams": 14279498,
-      "spotify": {
-        "id": "3QIoEi8Enr9uHffwInGIsC",
-        "name": "Please Come Home for Christmas - 2013 Remaster",
-        "artists": [
-          "Eagles"
-        ],
-        "album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
-        "popularity": 0,
-        "duration_ms": 177440,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-        "explicit": false,
-        "release_date": "1978-11-27"
-      },
-      "display_title": "Please Come Home for Christmas - 2013 Remaster",
-      "display_artist": "Eagles"
-    },
-    {
-      "rank": 36,
-      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
-      "title": "Run Rudolph Run - Single Version",
-      "artist": "Chuck Berry",
-      "daily_streams": 2420936,
-      "total_streams": 15254258,
-      "spotify": {
-        "id": "2pnPe4pJtq7689i5ydzvJJ",
-        "name": "Run Rudolph Run",
-        "artists": [
-          "Chuck Berry"
-        ],
-        "album": "Rock 'N' Roll Rarities",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27339807cff601735a3dec9e24c",
-        "popularity": 0,
-        "duration_ms": 165733,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
-        "explicit": false,
-        "release_date": "1986-01-01"
-      },
-      "display_title": "Run Rudolph Run",
-      "display_artist": "Chuck Berry"
-    },
-    {
-      "rank": 37,
-      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
-      "title": "Step Into Christmas",
-      "artist": "Elton John",
-      "daily_streams": 2377623,
-      "total_streams": 15325750,
-      "spotify": {
-        "id": "6sBWmE23q6xQHlnEZ8jYPT",
-        "name": "Step Into Christmas - Remastered 1995",
-        "artists": [
-          "Elton John"
-        ],
-        "album": "Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
-        "popularity": 0,
-        "duration_ms": 272393,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
-        "explicit": false,
-        "release_date": "1973-10-05"
-      },
-      "display_title": "Step Into Christmas - Remastered 1995",
-      "display_artist": "Elton John"
-    },
-    {
-      "rank": 38,
-      "track_id": "7qjZnBKE73H4Oxkopwulqe",
-      "title": "back to friends",
-      "artist": "sombr",
-      "daily_streams": 2339586,
-      "total_streams": 18666422,
-      "spotify": {
-        "id": "7qjZnBKE73H4Oxkopwulqe",
-        "name": "back to friends",
-        "artists": [
-          "sombr"
-        ],
-        "album": "I Barely Know Her",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
-        "popularity": 0,
-        "duration_ms": 199032,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
-        "explicit": false,
-        "release_date": "2025-08-22"
-      },
-      "display_title": "back to friends",
-      "display_artist": "sombr"
-    },
-    {
-      "rank": 39,
-      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "title": "Earrings",
-      "artist": "Malcolm Todd",
-      "daily_streams": 2280396,
-      "total_streams": 16594153,
-      "spotify": {
-        "id": "0eAuGrXyGFYwur9ARUe7LJ",
-        "name": "Earrings",
-        "artists": [
-          "Malcolm Todd"
-        ],
-        "album": "Sweet Boy",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
-        "popularity": 0,
-        "duration_ms": 151500,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-        "explicit": false,
-        "release_date": "2024-04-05"
-      },
-      "display_title": "Earrings",
-      "display_artist": "Malcolm Todd"
-    },
-    {
-      "rank": 40,
-      "track_id": "0vGKL7wzfkhzGEJScbYt7N",
-      "title": "Olimpo",
-      "artist": "Neton Vega",
-      "daily_streams": 2214581,
-      "total_streams": 17264665,
-      "spotify": {
-        "id": "0vGKL7wzfkhzGEJScbYt7N",
-        "name": "Olimpo",
-        "artists": [
-          "Neton Vega",
-          "Fuerza Regida"
-        ],
-        "album": "Olimpo",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
-        "popularity": 0,
-        "duration_ms": 149729,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-        "explicit": false,
-        "release_date": "2026-10-23"
-      },
-      "display_title": "Olimpo",
-      "display_artist": "Neton Vega, Fuerza Regida"
-    },
-    {
-      "rank": 41,
-      "track_id": "0hz5PNF2wejwUKCMpesQWt",
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran",
-      "daily_streams": 2193240,
-      "total_streams": 12918318,
-      "spotify": {
-        "id": "0hz5PNF2wejwUKCMpesQWt",
-        "name": "Merry Christmas",
-        "artists": [
-          "Ed Sheeran",
-          "Elton John"
-        ],
-        "album": "+-=\u00f7\u00d7 (Tour Collection)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273e88b1e1a3534ea4fced8dc24",
-        "popularity": 0,
-        "duration_ms": 208546,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0hz5PNF2wejwUKCMpesQWt",
-        "explicit": false,
-        "release_date": "2024-09-27"
-      },
-      "display_title": "Merry Christmas",
-      "display_artist": "Ed Sheeran, Elton John"
-    },
-    {
-      "rank": 42,
-      "track_id": "2009X8GyWTqyxIdzAEYW6N",
-      "title": "The One That Got Away",
-      "artist": "Katy Perry",
-      "daily_streams": 2188763,
-      "total_streams": 16897287,
-      "spotify": {
-        "id": "2009X8GyWTqyxIdzAEYW6N",
-        "name": "The One That Got Away",
-        "artists": [
-          "Katy Perry"
-        ],
-        "album": "Teenage Dream",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
-        "popularity": 0,
-        "duration_ms": 227333,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
-        "explicit": false,
-        "release_date": "2010-01-01"
-      },
-      "display_title": "The One That Got Away",
-      "display_artist": "Katy Perry"
-    },
-    {
-      "rank": 43,
-      "track_id": "3VTNVsTTu05dmTsVFrmGpK",
-      "title": "Fairytale of New York",
-      "artist": "The Pogues",
-      "daily_streams": 2187165,
-      "total_streams": 12632347,
-      "spotify": {
-        "id": "3VTNVsTTu05dmTsVFrmGpK",
-        "name": "Fairytale of New York (feat. Kirsty MacColl)",
-        "artists": [
-          "The Pogues",
-          "Kirsty MacColl"
-        ],
-        "album": "If I Should Fall from Grace with God (Expanded Edition)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273d78a4f4946cd9081bd6b57b5",
-        "popularity": 0,
-        "duration_ms": 272466,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
-        "explicit": false,
-        "release_date": "1988-09-05"
-      },
-      "display_title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "display_artist": "The Pogues, Kirsty MacColl"
-    },
-    {
-      "rank": 44,
-      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
-      "title": "Treat You Better",
-      "artist": "Shawn Mendes",
-      "daily_streams": 2184746,
-      "total_streams": 15560586,
-      "spotify": {
-        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
-        "name": "Treat You Better",
-        "artists": [
-          "Shawn Mendes"
-        ],
-        "album": "Illuminate",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
-        "popularity": 0,
-        "duration_ms": 187973,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
-        "explicit": false,
-        "release_date": "2017-04-20"
-      },
-      "display_title": "Treat You Better",
-      "display_artist": "Shawn Mendes"
-    },
-    {
-      "rank": 45,
       "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
       "title": "Die With A Smile",
       "artist": "Lady Gaga",
-      "daily_streams": 2178589,
-      "total_streams": 16494555,
+      "daily_streams": 2392024,
+      "total_streams": 16636800,
       "spotify": {
         "id": "7so0lgd0zP2Sbgs2d7a1SZ",
         "name": "Die With A Smile",
@@ -1154,12 +876,62 @@
       "display_artist": "Lady Gaga, Bruno Mars"
     },
     {
-      "rank": 46,
+      "rank": 35,
+      "track_id": "27qAMKrDdKEs8HDXcvR24R",
+      "title": "Driving Home for Christmas - 2019 Remaster",
+      "artist": "Chris Rea",
+      "daily_streams": 2389568,
+      "total_streams": 15641345,
+      "spotify": {
+        "id": "27qAMKrDdKEs8HDXcvR24R",
+        "name": "Driving Home for Christmas - 2019 Remaster",
+        "artists": [
+          "Chris Rea"
+        ],
+        "album": "Dancing with Strangers (Deluxe Edition, 2019 Remaster)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273952d1b269c3e6db7bf69974b",
+        "popularity": 0,
+        "duration_ms": 241626,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
+        "explicit": false,
+        "release_date": "1987-08-02"
+      },
+      "display_title": "Driving Home for Christmas - 2019 Remaster",
+      "display_artist": "Chris Rea"
+    },
+    {
+      "rank": 36,
+      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "daily_streams": 2389241,
+      "total_streams": 15884516,
+      "spotify": {
+        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
+        "name": "Treat You Better",
+        "artists": [
+          "Shawn Mendes"
+        ],
+        "album": "Illuminate",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
+        "popularity": 0,
+        "duration_ms": 187973,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
+        "explicit": false,
+        "release_date": "2017-04-20"
+      },
+      "display_title": "Treat You Better",
+      "display_artist": "Shawn Mendes"
+    },
+    {
+      "rank": 37,
       "track_id": "70cHKK8bHAfJrOGVnfRG9J",
       "title": "Nicole Kidman",
       "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2170550,
-      "total_streams": 17436478,
+      "daily_streams": 2376329,
+      "total_streams": 17205557,
       "spotify": {
         "id": "70cHKK8bHAfJrOGVnfRG9J",
         "name": "Nicole Kidman",
@@ -1179,12 +951,12 @@
       "display_artist": "AD\u00c9LA"
     },
     {
-      "rank": 47,
+      "rank": 38,
       "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "title": "Beauty And A Beat",
       "artist": "Justin Bieber",
-      "daily_streams": 2169902,
-      "total_streams": 16659883,
+      "daily_streams": 2352481,
+      "total_streams": 16615695,
       "spotify": {
         "id": "6QFCMUUq1T2Vf5sFUXcuQ7",
         "name": "Beauty And A Beat",
@@ -1205,12 +977,163 @@
       "display_artist": "Justin Bieber, Nicki Minaj"
     },
     {
-      "rank": 48,
+      "rank": 39,
+      "track_id": "0vGKL7wzfkhzGEJScbYt7N",
+      "title": "Olimpo",
+      "artist": "Neton Vega",
+      "daily_streams": 2347886,
+      "total_streams": 17281609,
+      "spotify": {
+        "id": "0vGKL7wzfkhzGEJScbYt7N",
+        "name": "Olimpo",
+        "artists": [
+          "Neton Vega",
+          "Fuerza Regida"
+        ],
+        "album": "Olimpo",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
+        "popularity": 0,
+        "duration_ms": 149729,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
+        "explicit": false,
+        "release_date": "2026-10-23"
+      },
+      "display_title": "Olimpo",
+      "display_artist": "Neton Vega, Fuerza Regida"
+    },
+    {
+      "rank": 40,
+      "track_id": "2009X8GyWTqyxIdzAEYW6N",
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "daily_streams": 2335324,
+      "total_streams": 16618555,
+      "spotify": {
+        "id": "2009X8GyWTqyxIdzAEYW6N",
+        "name": "The One That Got Away",
+        "artists": [
+          "Katy Perry"
+        ],
+        "album": "Teenage Dream",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
+        "popularity": 0,
+        "duration_ms": 227333,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+        "explicit": false,
+        "release_date": "2010-01-01"
+      },
+      "display_title": "The One That Got Away",
+      "display_artist": "Katy Perry"
+    },
+    {
+      "rank": 41,
+      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs",
+      "title": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "daily_streams": 2334295,
+      "total_streams": 16453591,
+      "spotify": {
+        "id": "6Qyc6fS4DsZjB2mRW9DsQs",
+        "name": "Iris",
+        "artists": [
+          "The Goo Goo Dolls"
+        ],
+        "album": "Dizzy up the Girl",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
+        "popularity": 0,
+        "duration_ms": 289533,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
+        "explicit": false,
+        "release_date": "1998"
+      },
+      "display_title": "Iris",
+      "display_artist": "The Goo Goo Dolls"
+    },
+    {
+      "rank": 42,
+      "track_id": "3QIoEi8Enr9uHffwInGIsC",
+      "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
+      "artist": "Eagles",
+      "daily_streams": 2328601,
+      "total_streams": 14933406,
+      "spotify": {
+        "id": "3QIoEi8Enr9uHffwInGIsC",
+        "name": "Please Come Home for Christmas - 2013 Remaster",
+        "artists": [
+          "Eagles"
+        ],
+        "album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
+        "popularity": 0,
+        "duration_ms": 177440,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+        "explicit": false,
+        "release_date": "1978-11-27"
+      },
+      "display_title": "Please Come Home for Christmas - 2013 Remaster",
+      "display_artist": "Eagles"
+    },
+    {
+      "rank": 43,
+      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
+      "title": "Do They Know It's Christmas? - 1984 Version",
+      "artist": "Band Aid",
+      "daily_streams": 2322439,
+      "total_streams": 15171597,
+      "spotify": {
+        "id": "4Yg2w0P29BBBMixyeNjDtj",
+        "name": "Do They Know It's Christmas? - 1984 Version",
+        "artists": [
+          "Band Aid"
+        ],
+        "album": "Do They Know It\u2019s Christmas?",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273d549b09f0264901929eaa6e8",
+        "popularity": 0,
+        "duration_ms": 222533,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
+        "explicit": false,
+        "release_date": "1984-11-25"
+      },
+      "display_title": "Do They Know It's Christmas? - 1984 Version",
+      "display_artist": "Band Aid"
+    },
+    {
+      "rank": 44,
+      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "daily_streams": 2309578,
+      "total_streams": 16756541,
+      "spotify": {
+        "id": "1qbmS6ep2hbBRaEZFpn7BX",
+        "name": "Man I Need",
+        "artists": [
+          "Olivia Dean"
+        ],
+        "album": "Man I Need",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+        "popularity": 0,
+        "duration_ms": 184000,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+        "explicit": false,
+        "release_date": "2025-08-15"
+      },
+      "display_title": "Man I Need",
+      "display_artist": "Olivia Dean"
+    },
+    {
+      "rank": 45,
       "track_id": "6VDw2mGBIa4csypjOhS6JT",
       "title": "Suzuki (from GTAVI: The Album)",
       "artist": "Fuerza Regida",
-      "daily_streams": 2131795,
-      "total_streams": 16390027,
+      "daily_streams": 2307924,
+      "total_streams": 16441994,
       "spotify": {
         "id": "6VDw2mGBIa4csypjOhS6JT",
         "name": "Suzuki (from GTAVI: The Album)",
@@ -1231,12 +1154,37 @@
       "display_artist": "Fuerza Regida, Grand Theft Auto VI"
     },
     {
-      "rank": 49,
+      "rank": 46,
+      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
+      "title": "Run Rudolph Run - Single Version",
+      "artist": "Chuck Berry",
+      "daily_streams": 2294789,
+      "total_streams": 15689123,
+      "spotify": {
+        "id": "2pnPe4pJtq7689i5ydzvJJ",
+        "name": "Run Rudolph Run",
+        "artists": [
+          "Chuck Berry"
+        ],
+        "album": "Rock 'N' Roll Rarities",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27339807cff601735a3dec9e24c",
+        "popularity": 0,
+        "duration_ms": 165733,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
+        "explicit": false,
+        "release_date": "1986-01-01"
+      },
+      "display_title": "Run Rudolph Run",
+      "display_artist": "Chuck Berry"
+    },
+    {
+      "rank": 47,
       "track_id": "1mKXFLRA179hdOWQBwUk9e",
       "title": "Just Give Me a Reason",
       "artist": "P!nk",
-      "daily_streams": 2103684,
-      "total_streams": 15821473,
+      "daily_streams": 2281347,
+      "total_streams": 15870209,
       "spotify": {
         "id": "1mKXFLRA179hdOWQBwUk9e",
         "name": "Just Give Me a Reason (feat. Nate Ruess)",
@@ -1257,29 +1205,79 @@
       "display_artist": "P!nk, Nate Ruess"
     },
     {
-      "rank": 50,
-      "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "daily_streams": 2097462,
-      "total_streams": 16778659,
+      "rank": 48,
+      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
+      "title": "Step Into Christmas",
+      "artist": "Elton John",
+      "daily_streams": 2263920,
+      "total_streams": 15698493,
       "spotify": {
-        "id": "1qbmS6ep2hbBRaEZFpn7BX",
-        "name": "Man I Need",
+        "id": "6sBWmE23q6xQHlnEZ8jYPT",
+        "name": "Step Into Christmas - Remastered 1995",
         "artists": [
-          "Olivia Dean"
+          "Elton John"
         ],
-        "album": "Man I Need",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+        "album": "Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
         "popularity": 0,
-        "duration_ms": 184000,
+        "duration_ms": 272393,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+        "spotify_url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
         "explicit": false,
-        "release_date": "2025-08-15"
+        "release_date": "1973-10-05"
       },
-      "display_title": "Man I Need",
-      "display_artist": "Olivia Dean"
+      "display_title": "Step Into Christmas - Remastered 1995",
+      "display_artist": "Elton John"
+    },
+    {
+      "rank": 49,
+      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "daily_streams": 2216034,
+      "total_streams": 15084908,
+      "spotify": {
+        "id": "7ujApz6iFP3PmKIDGcaGbe",
+        "name": "Great Expectation",
+        "artists": [
+          "SIENNA SPIRO"
+        ],
+        "album": "Visitor",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+        "popularity": 0,
+        "duration_ms": 173975,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+        "explicit": false,
+        "release_date": "2026-07-02"
+      },
+      "display_title": "Great Expectation",
+      "display_artist": "SIENNA SPIRO"
+    },
+    {
+      "rank": 50,
+      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
+      "title": "Carol of the Bells",
+      "artist": "Mykola Dmytrovych Leontovych",
+      "daily_streams": 2213727,
+      "total_streams": 14835834,
+      "spotify": {
+        "id": "4tHqQMWSqmL6YjXwsqthDI",
+        "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+        "artists": [
+          "John Williams"
+        ],
+        "album": "Home Alone (Original Motion Picture Soundtrack)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273f497846e25233023ca7cb8b1",
+        "popularity": 0,
+        "duration_ms": 85266,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+        "explicit": false,
+        "release_date": "1990"
+      },
+      "display_title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "display_artist": "John Williams"
     }
   ]
 }
