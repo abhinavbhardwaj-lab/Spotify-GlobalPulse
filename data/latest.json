@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "kworb.net global_daily + spotify-web-api",
   "track_count": 50,
   "tracks": [
@@ -8,8 +8,8 @@
       "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
       "title": "Stop The Wedding!",
       "artist": "Ashe",
-      "daily_streams": 3820386,
-      "total_streams": 24938561,
+      "daily_streams": 4064849,
+      "total_streams": 24933653,
       "spotify": {
         "id": "7MOO89Qv9AV7VZkt5mcqA8",
         "name": "Stop The Wedding!",
@@ -30,36 +30,11 @@
     },
     {
       "rank": 2,
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "title": "The End Of The World",
-      "artist": "SIENNA SPIRO",
-      "daily_streams": 3622850,
-      "total_streams": 24346104,
-      "spotify": {
-        "id": "5TD9DWILo3k2FG7GmxyXML",
-        "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-        "artists": [
-          "SIENNA SPIRO"
-        ],
-        "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
-        "popularity": 0,
-        "duration_ms": 170718,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-        "explicit": false,
-        "release_date": "2026-12-04"
-      },
-      "display_title": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "display_artist": "SIENNA SPIRO"
-    },
-    {
-      "rank": 3,
       "track_id": "3h5T5JypYU7huFiVYhv1dr",
       "title": "BbY WOW",
       "artist": "KAROL G",
-      "daily_streams": 3552003,
-      "total_streams": 24007199,
+      "daily_streams": 3650476,
+      "total_streams": 23809376,
       "spotify": {
         "id": "3h5T5JypYU7huFiVYhv1dr",
         "name": "BbY WOW",
@@ -81,12 +56,37 @@
       "display_artist": "KAROL G, Judeline, rusowsky"
     },
     {
+      "rank": 3,
+      "track_id": "5TD9DWILo3k2FG7GmxyXML",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "daily_streams": 3643842,
+      "total_streams": 24115764,
+      "spotify": {
+        "id": "5TD9DWILo3k2FG7GmxyXML",
+        "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+        "artists": [
+          "SIENNA SPIRO"
+        ],
+        "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+        "popularity": 0,
+        "duration_ms": 170718,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+        "explicit": false,
+        "release_date": "2026-12-04"
+      },
+      "display_title": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "display_artist": "SIENNA SPIRO"
+    },
+    {
       "rank": 4,
       "track_id": "55pBIZO1cqoldeqpp5WR7H",
       "title": "the cure",
       "artist": "Olivia Rodrigo",
-      "daily_streams": 3353875,
-      "total_streams": 21321756,
+      "daily_streams": 3282876,
+      "total_streams": 21266587,
       "spotify": {
         "id": "55pBIZO1cqoldeqpp5WR7H",
         "name": "the cure",
@@ -110,8 +110,8 @@
       "track_id": "2sFepQNyl1WjpROruP8bJ0",
       "title": "Housewife",
       "artist": "Tate McRae",
-      "daily_streams": 3110675,
-      "total_streams": 18846472,
+      "daily_streams": 3223651,
+      "total_streams": 19070600,
       "spotify": {
         "id": "2sFepQNyl1WjpROruP8bJ0",
         "name": "Housewife",
@@ -132,11 +132,36 @@
     },
     {
       "rank": 6,
+      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "daily_streams": 3124188,
+      "total_streams": 19131674,
+      "spotify": {
+        "id": "1o9mAOmNm3wT2NdyGV1Ard",
+        "name": "Babydoll",
+        "artists": [
+          "Jamie Miller"
+        ],
+        "album": "Babydoll",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
+        "popularity": 0,
+        "duration_ms": 178822,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+        "explicit": false,
+        "release_date": "2026-08-07"
+      },
+      "display_title": "Babydoll",
+      "display_artist": "Jamie Miller"
+    },
+    {
+      "rank": 7,
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "title": "Flower In A Hurricane",
       "artist": "Justice",
-      "daily_streams": 2985286,
-      "total_streams": 19345657,
+      "daily_streams": 2969414,
+      "total_streams": 19116029,
       "spotify": {
         "id": "4HCOHRCSQelz2GPX8iTamO",
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
@@ -160,37 +185,12 @@
       "display_artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard"
     },
     {
-      "rank": 7,
-      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
-      "title": "Babydoll",
-      "artist": "Jamie Miller",
-      "daily_streams": 2889324,
-      "total_streams": 19127982,
-      "spotify": {
-        "id": "1o9mAOmNm3wT2NdyGV1Ard",
-        "name": "Babydoll",
-        "artists": [
-          "Jamie Miller"
-        ],
-        "album": "Babydoll",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
-        "popularity": 0,
-        "duration_ms": 178822,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
-        "explicit": false,
-        "release_date": "2026-08-07"
-      },
-      "display_title": "Babydoll",
-      "display_artist": "Jamie Miller"
-    },
-    {
       "rank": 8,
       "track_id": "7qjZnBKE73H4Oxkopwulqe",
       "title": "back to friends",
       "artist": "sombr",
-      "daily_streams": 2864978,
-      "total_streams": 18205564,
+      "daily_streams": 2947831,
+      "total_streams": 18292757,
       "spotify": {
         "id": "7qjZnBKE73H4Oxkopwulqe",
         "name": "back to friends",
@@ -214,8 +214,8 @@
       "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
       "title": "Ain't In LA",
       "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2806405,
-      "total_streams": 17697942,
+      "daily_streams": 2899246,
+      "total_streams": 17739458,
       "spotify": {
         "id": "6U9VpmP3dEinuezxCJ2Zg9",
         "name": "Ain't In LA",
@@ -236,36 +236,11 @@
     },
     {
       "rank": 10,
-      "track_id": "2009X8GyWTqyxIdzAEYW6N",
-      "title": "The One That Got Away",
-      "artist": "Katy Perry",
-      "daily_streams": 2598271,
-      "total_streams": 16482154,
-      "spotify": {
-        "id": "2009X8GyWTqyxIdzAEYW6N",
-        "name": "The One That Got Away",
-        "artists": [
-          "Katy Perry"
-        ],
-        "album": "Teenage Dream",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
-        "popularity": 0,
-        "duration_ms": 227333,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
-        "explicit": false,
-        "release_date": "2010-01-01"
-      },
-      "display_title": "The One That Got Away",
-      "display_artist": "Katy Perry"
-    },
-    {
-      "rank": 11,
       "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "title": "Beauty And A Beat",
       "artist": "Justin Bieber",
-      "daily_streams": 2578673,
-      "total_streams": 16747734,
+      "daily_streams": 2696999,
+      "total_streams": 16843602,
       "spotify": {
         "id": "6QFCMUUq1T2Vf5sFUXcuQ7",
         "name": "Beauty And A Beat",
@@ -286,12 +261,12 @@
       "display_artist": "Justin Bieber, Nicki Minaj"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "track_id": "5pgi3SjJBTZWKBZ7wj0ZCc",
       "title": "Resenha 011",
       "artist": "DG e Batid\u00c3\u00a3o Stronda",
-      "daily_streams": 2501412,
-      "total_streams": 19409077,
+      "daily_streams": 2670268,
+      "total_streams": 19264668,
       "spotify": {
         "id": "5pgi3SjJBTZWKBZ7wj0ZCc",
         "name": "Resenha 011",
@@ -322,38 +297,62 @@
       "display_artist": "DG e Batid\u00e3o Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, MC Dricka, MC Mari, Mc Lele JP, Gaab"
     },
     {
-      "rank": 13,
-      "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
-      "title": "Die With A Smile",
-      "artist": "Lady Gaga",
-      "daily_streams": 2483539,
-      "total_streams": 16334018,
+      "rank": 12,
+      "track_id": "2009X8GyWTqyxIdzAEYW6N",
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "daily_streams": 2649350,
+      "total_streams": 16578628,
       "spotify": {
-        "id": "7so0lgd0zP2Sbgs2d7a1SZ",
-        "name": "Die With A Smile",
+        "id": "2009X8GyWTqyxIdzAEYW6N",
+        "name": "The One That Got Away",
         "artists": [
-          "Lady Gaga",
-          "Bruno Mars"
+          "Katy Perry"
         ],
-        "album": "MAYHEM",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b0860cf0a98e09663c82290c",
+        "album": "Teenage Dream",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731d955011a3ed477dc77865ad",
         "popularity": 0,
-        "duration_ms": 251667,
+        "duration_ms": 227333,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
+        "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
         "explicit": false,
-        "release_date": "2025-03-07"
+        "release_date": "2010-01-01"
       },
-      "display_title": "Die With A Smile",
-      "display_artist": "Lady Gaga, Bruno Mars"
+      "display_title": "The One That Got Away",
+      "display_artist": "Katy Perry"
+    },
+    {
+      "rank": 13,
+      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
+      "title": "Nicole Kidman",
+      "artist": "AD\u00c3\u0089LA",
+      "daily_streams": 2562721,
+      "total_streams": 15440818,
+      "spotify": {
+        "id": "70cHKK8bHAfJrOGVnfRG9J",
+        "name": "Nicole Kidman",
+        "artists": [
+          "AD\u00c9LA"
+        ],
+        "album": "PRIMA",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+        "popularity": 0,
+        "duration_ms": 181270,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+        "explicit": true,
+        "release_date": "2026-09-04"
+      },
+      "display_title": "Nicole Kidman",
+      "display_artist": "AD\u00c9LA"
     },
     {
       "rank": 14,
       "track_id": "5FVd6KXrgO9B3JPmC8OPst",
       "title": "Do I Wanna Know?",
       "artist": "Arctic Monkeys",
-      "daily_streams": 2462826,
-      "total_streams": 15432444,
+      "daily_streams": 2553316,
+      "total_streams": 15651443,
       "spotify": {
         "id": "5FVd6KXrgO9B3JPmC8OPst",
         "name": "Do I Wanna Know?",
@@ -374,36 +373,11 @@
     },
     {
       "rank": 15,
-      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
-      "title": "Nicole Kidman",
-      "artist": "AD\u00c3\u0089LA",
-      "daily_streams": 2449105,
-      "total_streams": 15328691,
-      "spotify": {
-        "id": "70cHKK8bHAfJrOGVnfRG9J",
-        "name": "Nicole Kidman",
-        "artists": [
-          "AD\u00c9LA"
-        ],
-        "album": "PRIMA",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-        "popularity": 0,
-        "duration_ms": 181270,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-        "explicit": true,
-        "release_date": "2026-09-04"
-      },
-      "display_title": "Nicole Kidman",
-      "display_artist": "AD\u00c9LA"
-    },
-    {
-      "rank": 16,
       "track_id": "1qbmS6ep2hbBRaEZFpn7BX",
       "title": "Man I Need",
       "artist": "Olivia Dean",
-      "daily_streams": 2342131,
-      "total_streams": 14484030,
+      "daily_streams": 2506710,
+      "total_streams": 14684784,
       "spotify": {
         "id": "1qbmS6ep2hbBRaEZFpn7BX",
         "name": "Man I Need",
@@ -423,37 +397,38 @@
       "display_artist": "Olivia Dean"
     },
     {
-      "rank": 17,
-      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
-      "title": "Vuelve",
-      "artist": "Anuel AA",
-      "daily_streams": 2270830,
-      "total_streams": 14989588,
+      "rank": 16,
+      "track_id": "7so0lgd0zP2Sbgs2d7a1SZ",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "daily_streams": 2439770,
+      "total_streams": 16244307,
       "spotify": {
-        "id": "4ahIZE1DJMjXcbw2DbXn3l",
-        "name": "Vuelve",
+        "id": "7so0lgd0zP2Sbgs2d7a1SZ",
+        "name": "Die With A Smile",
         "artists": [
-          "Anuel AA"
+          "Lady Gaga",
+          "Bruno Mars"
         ],
-        "album": "Real Hasta La Muerte II",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b7a7358892930f2e6f92aca2",
+        "album": "MAYHEM",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b0860cf0a98e09663c82290c",
         "popularity": 0,
-        "duration_ms": 290372,
+        "duration_ms": 251667,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-        "explicit": true,
-        "release_date": "2026-11-26"
+        "spotify_url": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
+        "explicit": false,
+        "release_date": "2025-03-07"
       },
-      "display_title": "Vuelve",
-      "display_artist": "Anuel AA"
+      "display_title": "Die With A Smile",
+      "display_artist": "Lady Gaga, Bruno Mars"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "track_id": "6Qyc6fS4DsZjB2mRW9DsQs",
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
-      "daily_streams": 2239643,
-      "total_streams": 14214312,
+      "daily_streams": 2353392,
+      "total_streams": 14275561,
       "spotify": {
         "id": "6Qyc6fS4DsZjB2mRW9DsQs",
         "name": "Iris",
@@ -473,87 +448,37 @@
       "display_artist": "The Goo Goo Dolls"
     },
     {
+      "rank": 18,
+      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
+      "title": "Vuelve",
+      "artist": "Anuel AA",
+      "daily_streams": 2331140,
+      "total_streams": 14966073,
+      "spotify": {
+        "id": "4ahIZE1DJMjXcbw2DbXn3l",
+        "name": "Vuelve",
+        "artists": [
+          "Anuel AA"
+        ],
+        "album": "Real Hasta La Muerte II",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b7a7358892930f2e6f92aca2",
+        "popularity": 0,
+        "duration_ms": 290372,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+        "explicit": true,
+        "release_date": "2026-11-26"
+      },
+      "display_title": "Vuelve",
+      "display_artist": "Anuel AA"
+    },
+    {
       "rank": 19,
-      "track_id": "4WFgvKVfEhb3IUAFGrutTR",
-      "title": "Love Me Not",
-      "artist": "Ravyn Lenae",
-      "daily_streams": 2236297,
-      "total_streams": 14291894,
-      "spotify": {
-        "id": "4WFgvKVfEhb3IUAFGrutTR",
-        "name": "Love Me Not",
-        "artists": [
-          "Ravyn Lenae"
-        ],
-        "album": "Bird's Eye",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2730e62daaea2c7b94053e1c142",
-        "popularity": 0,
-        "duration_ms": 213466,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-        "explicit": false,
-        "release_date": "2024-08-09"
-      },
-      "display_title": "Love Me Not",
-      "display_artist": "Ravyn Lenae"
-    },
-    {
-      "rank": 20,
-      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "title": "Earrings",
-      "artist": "Malcolm Todd",
-      "daily_streams": 2206988,
-      "total_streams": 14239973,
-      "spotify": {
-        "id": "0eAuGrXyGFYwur9ARUe7LJ",
-        "name": "Earrings",
-        "artists": [
-          "Malcolm Todd"
-        ],
-        "album": "Sweet Boy",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
-        "popularity": 0,
-        "duration_ms": 151500,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-        "explicit": false,
-        "release_date": "2024-04-05"
-      },
-      "display_title": "Earrings",
-      "display_artist": "Malcolm Todd"
-    },
-    {
-      "rank": 21,
-      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
-      "title": "Treat You Better",
-      "artist": "Shawn Mendes",
-      "daily_streams": 2201341,
-      "total_streams": 14523764,
-      "spotify": {
-        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
-        "name": "Treat You Better",
-        "artists": [
-          "Shawn Mendes"
-        ],
-        "album": "Illuminate",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
-        "popularity": 0,
-        "duration_ms": 187973,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
-        "explicit": false,
-        "release_date": "2017-04-20"
-      },
-      "display_title": "Treat You Better",
-      "display_artist": "Shawn Mendes"
-    },
-    {
-      "rank": 22,
       "track_id": "6VDw2mGBIa4csypjOhS6JT",
       "title": "Suzuki (from GTAVI: The Album)",
       "artist": "Fuerza Regida",
-      "daily_streams": 2198235,
-      "total_streams": 14959482,
+      "daily_streams": 2312129,
+      "total_streams": 14889773,
       "spotify": {
         "id": "6VDw2mGBIa4csypjOhS6JT",
         "name": "Suzuki (from GTAVI: The Album)",
@@ -574,37 +499,12 @@
       "display_artist": "Fuerza Regida, Grand Theft Auto VI"
     },
     {
-      "rank": 23,
-      "track_id": "49j6SvuvWfbEKZKzsHCdLJ",
-      "title": "stupid song",
-      "artist": "Olivia Rodrigo",
-      "daily_streams": 2157945,
-      "total_streams": 13275908,
-      "spotify": {
-        "id": "49j6SvuvWfbEKZKzsHCdLJ",
-        "name": "stupid song",
-        "artists": [
-          "Olivia Rodrigo"
-        ],
-        "album": "you seem pretty sad for a girl so in love",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
-        "popularity": 0,
-        "duration_ms": 209680,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "explicit": false,
-        "release_date": "2026-06-11"
-      },
-      "display_title": "stupid song",
-      "display_artist": "Olivia Rodrigo"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
       "title": "Sweater Weather",
       "artist": "The Neighbourhood",
-      "daily_streams": 2157049,
-      "total_streams": 14285444,
+      "daily_streams": 2281753,
+      "total_streams": 14319555,
       "spotify": {
         "id": "2QjOHCTQ1Jl3zawyYOpxh6",
         "name": "Sweater Weather",
@@ -624,12 +524,162 @@
       "display_artist": "The Neighbourhood"
     },
     {
+      "rank": 21,
+      "track_id": "0eAuGrXyGFYwur9ARUe7LJ",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "daily_streams": 2278272,
+      "total_streams": 14281373,
+      "spotify": {
+        "id": "0eAuGrXyGFYwur9ARUe7LJ",
+        "name": "Earrings",
+        "artists": [
+          "Malcolm Todd"
+        ],
+        "album": "Sweet Boy",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
+        "popularity": 0,
+        "duration_ms": 151500,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+        "explicit": false,
+        "release_date": "2024-04-05"
+      },
+      "display_title": "Earrings",
+      "display_artist": "Malcolm Todd"
+    },
+    {
+      "rank": 22,
+      "track_id": "003vvx7Niy0yvhvHt4a68B",
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "daily_streams": 2266556,
+      "total_streams": 13036115,
+      "spotify": {
+        "id": "003vvx7Niy0yvhvHt4a68B",
+        "name": "Mr. Brightside",
+        "artists": [
+          "The Killers"
+        ],
+        "album": "Hot Fuss",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
+        "popularity": 0,
+        "duration_ms": 222973,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
+        "explicit": false,
+        "release_date": "2004"
+      },
+      "display_title": "Mr. Brightside",
+      "display_artist": "The Killers"
+    },
+    {
+      "rank": 23,
+      "track_id": "4WFgvKVfEhb3IUAFGrutTR",
+      "title": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "daily_streams": 2247478,
+      "total_streams": 14354277,
+      "spotify": {
+        "id": "4WFgvKVfEhb3IUAFGrutTR",
+        "name": "Love Me Not",
+        "artists": [
+          "Ravyn Lenae"
+        ],
+        "album": "Bird's Eye",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2730e62daaea2c7b94053e1c142",
+        "popularity": 0,
+        "duration_ms": 213466,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+        "explicit": false,
+        "release_date": "2024-08-09"
+      },
+      "display_title": "Love Me Not",
+      "display_artist": "Ravyn Lenae"
+    },
+    {
+      "rank": 24,
+      "track_id": "1JSTJqkT5qHq8MDJnJbRE1",
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "daily_streams": 2243867,
+      "total_streams": 13873748,
+      "spotify": {
+        "id": "1JSTJqkT5qHq8MDJnJbRE1",
+        "name": "Every Breath You Take",
+        "artists": [
+          "The Police"
+        ],
+        "album": "Synchronicity (Remastered 2003)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
+        "popularity": 0,
+        "duration_ms": 253920,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1",
+        "explicit": false,
+        "release_date": "1983-06-17"
+      },
+      "display_title": "Every Breath You Take",
+      "display_artist": "The Police"
+    },
+    {
       "rank": 25,
+      "track_id": "49j6SvuvWfbEKZKzsHCdLJ",
+      "title": "stupid song",
+      "artist": "Olivia Rodrigo",
+      "daily_streams": 2217810,
+      "total_streams": 13406381,
+      "spotify": {
+        "id": "49j6SvuvWfbEKZKzsHCdLJ",
+        "name": "stupid song",
+        "artists": [
+          "Olivia Rodrigo"
+        ],
+        "album": "you seem pretty sad for a girl so in love",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
+        "popularity": 0,
+        "duration_ms": 209680,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+        "explicit": false,
+        "release_date": "2026-06-11"
+      },
+      "display_title": "stupid song",
+      "display_artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 26,
+      "track_id": "3qhlB30KknSejmIvZZLjOD",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "daily_streams": 2199173,
+      "total_streams": 13097893,
+      "spotify": {
+        "id": "3qhlB30KknSejmIvZZLjOD",
+        "name": "End of Beginning",
+        "artists": [
+          "Djo"
+        ],
+        "album": "DECIDE",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
+        "popularity": 0,
+        "duration_ms": 159245,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
+        "explicit": false,
+        "release_date": "2022-09-16"
+      },
+      "display_title": "End of Beginning",
+      "display_artist": "Djo"
+    },
+    {
+      "rank": 27,
       "track_id": "0vGKL7wzfkhzGEJScbYt7N",
       "title": "Olimpo",
       "artist": "Neton Vega",
-      "daily_streams": 2150399,
-      "total_streams": 14862528,
+      "daily_streams": 2190954,
+      "total_streams": 14694782,
       "spotify": {
         "id": "0vGKL7wzfkhzGEJScbYt7N",
         "name": "Olimpo",
@@ -650,12 +700,37 @@
       "display_artist": "Neton Vega, Fuerza Regida"
     },
     {
-      "rank": 26,
+      "rank": 28,
+      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "daily_streams": 2169982,
+      "total_streams": 14416626,
+      "spotify": {
+        "id": "3QGsuHI8jO1Rx4JWLUh9jd",
+        "name": "Treat You Better",
+        "artists": [
+          "Shawn Mendes"
+        ],
+        "album": "Illuminate",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
+        "popularity": 0,
+        "duration_ms": 187973,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd",
+        "explicit": false,
+        "release_date": "2017-04-20"
+      },
+      "display_title": "Treat You Better",
+      "display_artist": "Shawn Mendes"
+    },
+    {
+      "rank": 29,
       "track_id": "6HU7h9RYOaPRFeh0R3UeAr",
       "title": "deja vu",
       "artist": "Olivia Rodrigo",
-      "daily_streams": 2138140,
-      "total_streams": 13881056,
+      "daily_streams": 2154496,
+      "total_streams": 13897385,
       "spotify": {
         "id": "6HU7h9RYOaPRFeh0R3UeAr",
         "name": "deja vu",
@@ -675,62 +750,62 @@
       "display_artist": "Olivia Rodrigo"
     },
     {
-      "rank": 27,
-      "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
-      "title": "Self Aware",
-      "artist": "Temper City",
-      "daily_streams": 2122828,
-      "total_streams": 13500214,
+      "rank": 30,
+      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "daily_streams": 2085488,
+      "total_streams": 12104633,
       "spotify": {
-        "id": "4qW3BbQAwZsrnu8a3ZRdyT",
-        "name": "Self Aware",
+        "id": "7scFxt9VhL4FJwuPSfRlfN",
+        "name": "Choosin' Texas",
         "artists": [
-          "Temper City"
+          "Ella Langley"
         ],
-        "album": "Self Aware",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
+        "album": "Dandelion",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87",
         "popularity": 0,
-        "duration_ms": 180740,
+        "duration_ms": 231746,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
+        "spotify_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
         "explicit": false,
-        "release_date": "2026-02-15"
+        "release_date": "2026-04-10"
       },
-      "display_title": "Self Aware",
-      "display_artist": "Temper City"
+      "display_title": "Choosin' Texas",
+      "display_artist": "Ella Langley"
     },
     {
-      "rank": 28,
-      "track_id": "1JSTJqkT5qHq8MDJnJbRE1",
-      "title": "Every Breath You Take",
-      "artist": "The Police",
-      "daily_streams": 2121348,
-      "total_streams": 13687809,
+      "rank": 31,
+      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "daily_streams": 2078233,
+      "total_streams": 13080507,
       "spotify": {
-        "id": "1JSTJqkT5qHq8MDJnJbRE1",
-        "name": "Every Breath You Take",
+        "id": "7ujApz6iFP3PmKIDGcaGbe",
+        "name": "Great Expectation",
         "artists": [
-          "The Police"
+          "SIENNA SPIRO"
         ],
-        "album": "Synchronicity (Remastered 2003)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
+        "album": "Visitor",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
         "popularity": 0,
-        "duration_ms": 253920,
+        "duration_ms": 173975,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1",
+        "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
         "explicit": false,
-        "release_date": "1983-06-17"
+        "release_date": "2026-07-02"
       },
-      "display_title": "Every Breath You Take",
-      "display_artist": "The Police"
+      "display_title": "Great Expectation",
+      "display_artist": "SIENNA SPIRO"
     },
     {
-      "rank": 29,
+      "rank": 32,
       "track_id": "1mKXFLRA179hdOWQBwUk9e",
       "title": "Just Give Me a Reason",
       "artist": "P!nk",
-      "daily_streams": 2105536,
-      "total_streams": 13664875,
+      "daily_streams": 2074691,
+      "total_streams": 13533292,
       "spotify": {
         "id": "1mKXFLRA179hdOWQBwUk9e",
         "name": "Just Give Me a Reason (feat. Nate Ruess)",
@@ -751,112 +826,37 @@
       "display_artist": "P!nk, Nate Ruess"
     },
     {
-      "rank": 30,
-      "track_id": "3qhlB30KknSejmIvZZLjOD",
-      "title": "End of Beginning",
-      "artist": "Djo",
-      "daily_streams": 2066175,
-      "total_streams": 12905128,
-      "spotify": {
-        "id": "3qhlB30KknSejmIvZZLjOD",
-        "name": "End of Beginning",
-        "artists": [
-          "Djo"
-        ],
-        "album": "DECIDE",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
-        "popularity": 0,
-        "duration_ms": 159245,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
-        "explicit": false,
-        "release_date": "2022-09-16"
-      },
-      "display_title": "End of Beginning",
-      "display_artist": "Djo"
-    },
-    {
-      "rank": 31,
-      "track_id": "003vvx7Niy0yvhvHt4a68B",
-      "title": "Mr. Brightside",
-      "artist": "The Killers",
-      "daily_streams": 2059636,
-      "total_streams": 12744534,
-      "spotify": {
-        "id": "003vvx7Niy0yvhvHt4a68B",
-        "name": "Mr. Brightside",
-        "artists": [
-          "The Killers"
-        ],
-        "album": "Hot Fuss",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
-        "popularity": 0,
-        "duration_ms": 222973,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
-        "explicit": false,
-        "release_date": "2004"
-      },
-      "display_title": "Mr. Brightside",
-      "display_artist": "The Killers"
-    },
-    {
-      "rank": 32,
-      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
-      "title": "Great Expectation",
-      "artist": "SIENNA SPIRO",
-      "daily_streams": 2036685,
-      "total_streams": 13115030,
-      "spotify": {
-        "id": "7ujApz6iFP3PmKIDGcaGbe",
-        "name": "Great Expectation",
-        "artists": [
-          "SIENNA SPIRO"
-        ],
-        "album": "Visitor",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
-        "popularity": 0,
-        "duration_ms": 173975,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-        "explicit": false,
-        "release_date": "2026-07-02"
-      },
-      "display_title": "Great Expectation",
-      "display_artist": "SIENNA SPIRO"
-    },
-    {
       "rank": 33,
-      "track_id": "5XeFesFbtLpXzIVDNQP22n",
-      "title": "I Wanna Be Yours",
-      "artist": "Arctic Monkeys",
-      "daily_streams": 1977767,
-      "total_streams": 12942884,
+      "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "daily_streams": 2016542,
+      "total_streams": 13327530,
       "spotify": {
-        "id": "5XeFesFbtLpXzIVDNQP22n",
-        "name": "I Wanna Be Yours",
+        "id": "4qW3BbQAwZsrnu8a3ZRdyT",
+        "name": "Self Aware",
         "artists": [
-          "Arctic Monkeys"
+          "Temper City"
         ],
-        "album": "AM",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
+        "album": "Self Aware",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
         "popularity": 0,
-        "duration_ms": 183956,
+        "duration_ms": 180740,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "spotify_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
         "explicit": false,
-        "release_date": "2013-09-09"
+        "release_date": "2026-02-15"
       },
-      "display_title": "I Wanna Be Yours",
-      "display_artist": "Arctic Monkeys"
+      "display_title": "Self Aware",
+      "display_artist": "Temper City"
     },
     {
       "rank": 34,
       "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
       "title": "UNETHICAL",
       "artist": "Faouzia",
-      "daily_streams": 1966370,
-      "total_streams": 12302578,
+      "daily_streams": 2007637,
+      "total_streams": 12372465,
       "spotify": {
         "id": "7G8EmDx7L5zRHb6rBJDqEG",
         "name": "UNETHICAL",
@@ -877,11 +877,36 @@
     },
     {
       "rank": 35,
+      "track_id": "5XeFesFbtLpXzIVDNQP22n",
+      "title": "I Wanna Be Yours",
+      "artist": "Arctic Monkeys",
+      "daily_streams": 1998276,
+      "total_streams": 12923058,
+      "spotify": {
+        "id": "5XeFesFbtLpXzIVDNQP22n",
+        "name": "I Wanna Be Yours",
+        "artists": [
+          "Arctic Monkeys"
+        ],
+        "album": "AM",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
+        "popularity": 0,
+        "duration_ms": 183956,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "explicit": false,
+        "release_date": "2013-09-09"
+      },
+      "display_title": "I Wanna Be Yours",
+      "display_artist": "Arctic Monkeys"
+    },
+    {
+      "rank": 36,
       "track_id": "6dOtVTDdiauQNBQEDOtlAB",
       "title": "BIRDS OF A FEATHER",
       "artist": "Billie Eilish",
-      "daily_streams": 1952624,
-      "total_streams": 11973494,
+      "daily_streams": 1959822,
+      "total_streams": 12103376,
       "spotify": {
         "id": "6dOtVTDdiauQNBQEDOtlAB",
         "name": "BIRDS OF A FEATHER",
@@ -901,37 +926,12 @@
       "display_artist": "Billie Eilish"
     },
     {
-      "rank": 36,
-      "track_id": "6sGIMrtIzQjdzNndVxe397",
-      "title": "So Easy (To Fall In Love)",
-      "artist": "Olivia Dean",
-      "daily_streams": 1942702,
-      "total_streams": 12020756,
-      "spotify": {
-        "id": "6sGIMrtIzQjdzNndVxe397",
-        "name": "So Easy (To Fall In Love)",
-        "artists": [
-          "Olivia Dean"
-        ],
-        "album": "The Art of Loving",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-        "popularity": 0,
-        "duration_ms": 169000,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-        "explicit": false,
-        "release_date": "2025-09-26"
-      },
-      "display_title": "So Easy (To Fall In Love)",
-      "display_artist": "Olivia Dean"
-    },
-    {
       "rank": 37,
       "track_id": "21IYMdzTrzSe191Cy5eMap",
       "title": "Sailor Song",
       "artist": "Gigi Perez",
-      "daily_streams": 1930938,
-      "total_streams": 12649348,
+      "daily_streams": 1950388,
+      "total_streams": 12617684,
       "spotify": {
         "id": "21IYMdzTrzSe191Cy5eMap",
         "name": "Sailor Song",
@@ -952,11 +952,111 @@
     },
     {
       "rank": 38,
+      "track_id": "6sGIMrtIzQjdzNndVxe397",
+      "title": "So Easy (To Fall In Love)",
+      "artist": "Olivia Dean",
+      "daily_streams": 1949834,
+      "total_streams": 12048411,
+      "spotify": {
+        "id": "6sGIMrtIzQjdzNndVxe397",
+        "name": "So Easy (To Fall In Love)",
+        "artists": [
+          "Olivia Dean"
+        ],
+        "album": "The Art of Loving",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+        "popularity": 0,
+        "duration_ms": 169000,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+        "explicit": false,
+        "release_date": "2025-09-26"
+      },
+      "display_title": "So Easy (To Fall In Love)",
+      "display_artist": "Olivia Dean"
+    },
+    {
+      "rank": 39,
+      "track_id": "7J1uxwnxfQLu4APicE5Rnj",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "daily_streams": 1920640,
+      "total_streams": 11860572,
+      "spotify": {
+        "id": "7J1uxwnxfQLu4APicE5Rnj",
+        "name": "Billie Jean",
+        "artists": [
+          "Michael Jackson"
+        ],
+        "album": "Thriller",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+        "popularity": 0,
+        "duration_ms": 293802,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+        "explicit": false,
+        "release_date": "1982-11-30"
+      },
+      "display_title": "Billie Jean",
+      "display_artist": "Michael Jackson"
+    },
+    {
+      "rank": 40,
+      "track_id": "6oR9Lb8TWwZ60ybem3SHF8",
+      "title": "Music All Over Her Body",
+      "artist": "Finn Askew",
+      "daily_streams": 1917325,
+      "total_streams": 8357797,
+      "spotify": {
+        "id": "6oR9Lb8TWwZ60ybem3SHF8",
+        "name": "Music All Over Her Body",
+        "artists": [
+          "Finn Askew"
+        ],
+        "album": "Music All Over Her Body",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273c548437152c8caf875ffec6b",
+        "popularity": 0,
+        "duration_ms": 153290,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+        "explicit": true,
+        "release_date": "2026-09-16"
+      },
+      "display_title": "Music All Over Her Body",
+      "display_artist": "Finn Askew"
+    },
+    {
+      "rank": 41,
+      "track_id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "daily_streams": 1915367,
+      "total_streams": 9738992,
+      "spotify": {
+        "id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+        "name": "Ordinary",
+        "artists": [
+          "Alex Warren"
+        ],
+        "album": "You'll Be Alright, Kid (Chapter 1)",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b2738d18d73bbfc8985d52865edf",
+        "popularity": 0,
+        "duration_ms": 186964,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2RkZ5LkEzeHGRsmDqKwmaJ",
+        "explicit": false,
+        "release_date": "2024-09-26"
+      },
+      "display_title": "Ordinary",
+      "display_artist": "Alex Warren"
+    },
+    {
+      "rank": 42,
       "track_id": "70LcF31zb1H0PyJoS1Sx1r",
       "title": "Creep",
       "artist": "Radiohead",
-      "daily_streams": 1912406,
-      "total_streams": 12393071,
+      "daily_streams": 1905317,
+      "total_streams": 12354877,
       "spotify": {
         "id": "70LcF31zb1H0PyJoS1Sx1r",
         "name": "Creep",
@@ -976,37 +1076,12 @@
       "display_artist": "Radiohead"
     },
     {
-      "rank": 39,
-      "track_id": "7scFxt9VhL4FJwuPSfRlfN",
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "daily_streams": 1894635,
-      "total_streams": 11856785,
-      "spotify": {
-        "id": "7scFxt9VhL4FJwuPSfRlfN",
-        "name": "Choosin' Texas",
-        "artists": [
-          "Ella Langley"
-        ],
-        "album": "Dandelion",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87",
-        "popularity": 0,
-        "duration_ms": 231746,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
-        "explicit": false,
-        "release_date": "2026-04-10"
-      },
-      "display_title": "Choosin' Texas",
-      "display_artist": "Ella Langley"
-    },
-    {
-      "rank": 40,
+      "rank": 43,
       "track_id": "6U7pLc5fR5ksO2Ljl7Bgjo",
       "title": "ATRAVESAO",
       "artist": "Rey Quinto",
-      "daily_streams": 1868133,
-      "total_streams": 12082456,
+      "daily_streams": 1857477,
+      "total_streams": 12076718,
       "spotify": {
         "id": "6U7pLc5fR5ksO2Ljl7Bgjo",
         "name": "ATRAVESAO",
@@ -1027,112 +1102,12 @@
       "display_artist": "Rey Quinto, Peso Pluma"
     },
     {
-      "rank": 41,
-      "track_id": "4VnWT9DFcirLS1w90neMmM",
-      "title": "Alice",
-      "artist": "GDEE",
-      "daily_streams": 1836745,
-      "total_streams": 12457144,
-      "spotify": {
-        "id": "4VnWT9DFcirLS1w90neMmM",
-        "name": "Alice",
-        "artists": [
-          "GDEE"
-        ],
-        "album": "Alice",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b107c6c23cc32e8e2fbde8aa",
-        "popularity": 0,
-        "duration_ms": 199028,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM",
-        "explicit": false,
-        "release_date": "2026-10-02"
-      },
-      "display_title": "Alice",
-      "display_artist": "GDEE"
-    },
-    {
-      "rank": 42,
-      "track_id": "5Ohxk2dO5COHF1krpoPigN",
-      "title": "Sign of the Times",
-      "artist": "Harry Styles",
-      "daily_streams": 1823126,
-      "total_streams": 10191354,
-      "spotify": {
-        "id": "5Ohxk2dO5COHF1krpoPigN",
-        "name": "Sign of the Times",
-        "artists": [
-          "Harry Styles"
-        ],
-        "album": "Harry Styles",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
-        "popularity": 0,
-        "duration_ms": 340706,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
-        "explicit": false,
-        "release_date": "2017-05-12"
-      },
-      "display_title": "Sign of the Times",
-      "display_artist": "Harry Styles"
-    },
-    {
-      "rank": 43,
-      "track_id": "68lbSrXDORS51pmyjZv712",
-      "title": "SWIM",
-      "artist": "BTS",
-      "daily_streams": 1821226,
-      "total_streams": 11977970,
-      "spotify": {
-        "id": "68lbSrXDORS51pmyjZv712",
-        "name": "SWIM",
-        "artists": [
-          "BTS"
-        ],
-        "album": "ARIRANG",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-        "popularity": 0,
-        "duration_ms": 159007,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
-        "explicit": false,
-        "release_date": "2026-03-20"
-      },
-      "display_title": "SWIM",
-      "display_artist": "BTS"
-    },
-    {
       "rank": 44,
-      "track_id": "6oR9Lb8TWwZ60ybem3SHF8",
-      "title": "Music All Over Her Body",
-      "artist": "Finn Askew",
-      "daily_streams": 1795310,
-      "total_streams": 8010010,
-      "spotify": {
-        "id": "6oR9Lb8TWwZ60ybem3SHF8",
-        "name": "Music All Over Her Body",
-        "artists": [
-          "Finn Askew"
-        ],
-        "album": "Music All Over Her Body",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273c548437152c8caf875ffec6b",
-        "popularity": 0,
-        "duration_ms": 153290,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
-        "explicit": true,
-        "release_date": "2026-09-16"
-      },
-      "display_title": "Music All Over Her Body",
-      "display_artist": "Finn Askew"
-    },
-    {
-      "rank": 45,
       "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
       "title": "Babydoll",
       "artist": "Dominic Fike",
-      "daily_streams": 1793291,
-      "total_streams": 11608039,
+      "daily_streams": 1855585,
+      "total_streams": 11607968,
       "spotify": {
         "id": "7yNf9YjeO5JXUE3JEBgnYc",
         "name": "Babydoll",
@@ -1152,12 +1127,87 @@
       "display_artist": "Dominic Fike"
     },
     {
+      "rank": 45,
+      "track_id": "68lbSrXDORS51pmyjZv712",
+      "title": "SWIM",
+      "artist": "BTS",
+      "daily_streams": 1823274,
+      "total_streams": 11948594,
+      "spotify": {
+        "id": "68lbSrXDORS51pmyjZv712",
+        "name": "SWIM",
+        "artists": [
+          "BTS"
+        ],
+        "album": "ARIRANG",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
+        "popularity": 0,
+        "duration_ms": 159007,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+        "explicit": false,
+        "release_date": "2026-03-20"
+      },
+      "display_title": "SWIM",
+      "display_artist": "BTS"
+    },
+    {
       "rank": 46,
+      "track_id": "63gCdrDtZlt1PMIGrzYEqt",
+      "title": "Love Options",
+      "artist": "BESTie",
+      "daily_streams": 1815814,
+      "total_streams": 9287498,
+      "spotify": {
+        "id": "63gCdrDtZlt1PMIGrzYEqt",
+        "name": "Love Options",
+        "artists": [
+          "BESTie"
+        ],
+        "album": "Love Options",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273ffffd73723e720ebc9117046",
+        "popularity": 0,
+        "duration_ms": 194066,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
+        "explicit": false,
+        "release_date": "2013-10-17"
+      },
+      "display_title": "Love Options",
+      "display_artist": "BESTie"
+    },
+    {
+      "rank": 47,
+      "track_id": "2lTm559tuIvatlT1u0JYG2",
+      "title": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "daily_streams": 1809423,
+      "total_streams": 10605498,
+      "spotify": {
+        "id": "2lTm559tuIvatlT1u0JYG2",
+        "name": "BAILE INoLVIDABLE",
+        "artists": [
+          "Bad Bunny"
+        ],
+        "album": "DeB\u00cd TiRAR M\u00e1S FOToS",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+        "popularity": 0,
+        "duration_ms": 367725,
+        "preview_url": null,
+        "spotify_url": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2",
+        "explicit": true,
+        "release_date": "2025-01-05"
+      },
+      "display_title": "BAILE INoLVIDABLE",
+      "display_artist": "Bad Bunny"
+    },
+    {
+      "rank": 48,
       "track_id": "0QPdjsMOUhwouq1NS3HwfQ",
       "title": "Coming Up Roses",
       "artist": "Harry Styles",
-      "daily_streams": 1789320,
-      "total_streams": 9961606,
+      "daily_streams": 1806787,
+      "total_streams": 9979148,
       "spotify": {
         "id": "0QPdjsMOUhwouq1NS3HwfQ",
         "name": "Coming Up Roses",
@@ -1177,91 +1227,37 @@
       "display_artist": "Harry Styles"
     },
     {
-      "rank": 47,
-      "track_id": "7CyPwkp0oE8Ro9Dd5CUDjW",
-      "title": "One Of The Girls",
-      "artist": "The Weeknd",
-      "daily_streams": 1774422,
-      "total_streams": 11425821,
-      "spotify": {
-        "id": "7CyPwkp0oE8Ro9Dd5CUDjW",
-        "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
-        "artists": [
-          "The Weeknd",
-          "JENNIE",
-          "Lily-Rose Depp"
-        ],
-        "album": "The Idol Episode 4 (Music from the HBO Original Series)",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b273b0dd6a5cd1dec96c4119c262",
-        "popularity": 0,
-        "duration_ms": 244684,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
-        "explicit": false,
-        "release_date": "2023-06-23"
-      },
-      "display_title": "One Of The Girls (with JENNIE, Lily Rose Depp)",
-      "display_artist": "The Weeknd, JENNIE, Lily-Rose Depp"
-    },
-    {
-      "rank": 48,
-      "track_id": "0tW2gwaRzFQQrgr2UCO56G",
-      "title": "Alfaaz",
-      "artist": "Hamza Malik",
-      "daily_streams": 1769014,
-      "total_streams": 12444269,
-      "spotify": {
-        "id": "0tW2gwaRzFQQrgr2UCO56G",
-        "name": "Alfaaz",
-        "artists": [
-          "Hamza Malik",
-          "Zain Zohaib"
-        ],
-        "album": "Alfaaz",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
-        "popularity": 0,
-        "duration_ms": 184373,
-        "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
-        "explicit": false,
-        "release_date": "2026-07-23"
-      },
-      "display_title": "Alfaaz",
-      "display_artist": "Hamza Malik, Zain Zohaib"
-    },
-    {
       "rank": 49,
-      "track_id": "7MXVkk9YMctZqd1Srtv4MB",
-      "title": "Starboy",
-      "artist": "The Weeknd",
-      "daily_streams": 1765879,
-      "total_streams": 11569178,
+      "track_id": "4VnWT9DFcirLS1w90neMmM",
+      "title": "Alice",
+      "artist": "GDEE",
+      "daily_streams": 1800177,
+      "total_streams": 12419547,
       "spotify": {
-        "id": "7MXVkk9YMctZqd1Srtv4MB",
-        "name": "Starboy",
+        "id": "4VnWT9DFcirLS1w90neMmM",
+        "name": "Alice",
         "artists": [
-          "The Weeknd",
-          "Daft Punk"
+          "GDEE"
         ],
-        "album": "Starboy",
-        "album_image": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
+        "album": "Alice",
+        "album_image": "https://i.scdn.co/image/ab67616d0000b273b107c6c23cc32e8e2fbde8aa",
         "popularity": 0,
-        "duration_ms": 230453,
+        "duration_ms": 199028,
         "preview_url": null,
-        "spotify_url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
-        "explicit": true,
-        "release_date": "2016-11-25"
+        "spotify_url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM",
+        "explicit": false,
+        "release_date": "2026-10-02"
       },
-      "display_title": "Starboy",
-      "display_artist": "The Weeknd, Daft Punk"
+      "display_title": "Alice",
+      "display_artist": "GDEE"
     },
     {
       "rank": 50,
       "track_id": "1ApUYfDejOBvrTnar2Wyf3",
       "title": "Shotta's.",
       "artist": "Season 25",
-      "daily_streams": 1761344,
-      "total_streams": 11157130,
+      "daily_streams": 1798877,
+      "total_streams": 11254148,
       "spotify": {
         "id": "1ApUYfDejOBvrTnar2Wyf3",
         "name": "Shotta's.",
